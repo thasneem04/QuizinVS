@@ -1,0 +1,974 @@
+[
+  {
+    "id": 21,
+    "question": "Which are the fundamental data types in C?",
+    "code": "",
+    "options": [
+      "char",
+      "int",
+      "float",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "The fundamental / basic data types in C language:\n\nchar\nint\nfloat"
+  },
+  {
+    "id": 22,
+    "question": "How many byte(s) does a char type take in C?",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The char data type takes one byte in the memory."
+  },
+  {
+    "id": 23,
+    "question": "For which type, the format specifier \"%i\" is used?",
+    "code": "",
+    "options": [
+      "int",
+      "char",
+      "float",
+      "double"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In C programming language, both of the format specifier %d and %i are used for int type, where %d specifies the type of variable as decimal and %i specifies the type as integer."
+  },
+  {
+    "id": 24,
+    "question": "What is the difference between float and double in C?",
+    "code": "",
+    "options": [
+      "both are used for the same purpose",
+      "double can store just double value as compare to float value",
+      "double is an enhanced version of float and was introduced in C99",
+      "double is more precise than float and can store 64 bits"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "In C programming language, the double is more precise than float and can store 64 bits."
+  },
+  {
+    "id": 25,
+    "question": "Which is the correct format specifier for double type value in C?",
+    "code": "",
+    "options": [
+      "%d",
+      "%f",
+      "%lf",
+      "%LF"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The %lf is used to represent a double type value in C programming language."
+  },
+  {
+    "id": 26,
+    "question": "The short type represents ___.",
+    "code": "",
+    "options": [
+      "int",
+      "float",
+      "unsigned int",
+      "short int"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The short type represents short int in C language."
+  },
+  {
+    "id": 27,
+    "question": "How many byte(s) does a short type take in C?",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In C programming language, the short or short int takes 2 bytes (16 bits) in memory."
+  },
+  {
+    "id": 28,
+    "question": "What is the correct syntax to declare a variable in C?",
+    "code": "",
+    "options": [
+      "data_type variable_name;",
+      "data_type as variable_name;",
+      "variable_name data_type;",
+      "variable_name as data_type;"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In C language, the correct syntax to declare a variable is:\n\ndata_type variable_name;\nWhere, data_type is the type of data (such as int, char, float, etc) and variable_name is a valid identifier. For example: int age;"
+  },
+  {
+    "id": 29,
+    "question": "How many types of qualifiers are there in C language?",
+    "code": "",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "There are 3 types of qualifiers in C language, they are:\n\nSize qualifiers\nSign qualifiers\nType qualifiers"
+  },
+  {
+    "id": 30,
+    "question": "Which is/are the size qualifier(s) in C language?",
+    "code": "",
+    "options": [
+      "short",
+      "long",
+      "double",
+      "Both A. and B"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "The size qualifiers are short and long."
+  },
+  {
+    "id": 31,
+    "question": "Which is/are the sign qualifier(s) in C language?",
+    "code": "",
+    "options": [
+      "signed",
+      "unsigned",
+      "long",
+      "Both A. and B"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "The sign qualifiers are used to specify the signed nature of an integer type. The sign qualifiers are signed and unsigned."
+  },
+  {
+    "id": 32,
+    "question": "Which is/are the type qualifier(s) in C language?",
+    "code": "",
+    "options": [
+      "const",
+      "volatile",
+      "static",
+      "Both A. and B"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "The type qualifiers are const and \"volatile\"."
+  },
+  {
+    "id": 33,
+    "question": "Which is correct with respect to the size of the data types in C?",
+    "code": "",
+    "options": [
+      "char > int > float",
+      "char < int < float",
+      "int < char < float",
+      "int < chat > float"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The correct order of the data types as per the size is: char < int > float."
+  },
+  {
+    "id": 34,
+    "question": "Which operator is used to find the remainder of two numbers in C?",
+    "code": "",
+    "options": [
+      "/",
+      "\\",
+      "%",
+      "//"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The % operator is known as \"Modulus Operator\" and it is used to find the remainder of two numbers."
+  },
+  {
+    "id": 35,
+    "question": "Which of the following is not an arithmetic expression?",
+    "code": "",
+    "options": [
+      "x = 10",
+      "x /= 10",
+      "x %= 10",
+      "x != 10"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "x != 10 is not a valid arithmetic expression."
+  },
+  {
+    "id": 36,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int x = 20;\n    x %= 3;\n    printf(\"%d\",x);\n    return 0;\n}",
+    "options": [
+      "2",
+      "2.5",
+      "Error",
+      "Warning"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In the above code, the value of x is 20 and then in the next statement, the expression is x %= 3. That will be evaluate as:\n\nx %= 3;\nx = x % 3;\nx = 20 %3;\nx = 2"
+  },
+  {
+    "id": 37,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    float x = 21.0;\n    x %= 3.0;\n    printf(\"%f\",x);\n    return 0;\n}",
+    "options": [
+      "7",
+      "7.00",
+      "7.000000",
+      "Error"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "In the above code, we are performing modulus operation with float values. Modulus operator doesn't work with float and double operands. Thus, the output will be:\n\nerror: invalid operands to binary % (have \u2018float\u2019 and \u2018double\u2019)"
+  },
+  {
+    "id": 38,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    float x = 23.456;\n    printf(\"%.2f\",x);\n    return 0;\n}",
+    "options": [
+      "23.45600",
+      "23.456",
+      "23.45",
+      "23.46"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "In the above code, the value of x is 23.456 and we are printing the value of x using the %.2f format specifier. %.2f rounds the value and prints the 2 digits after the decimal point."
+  },
+  {
+    "id": 39,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nvoid main()\n{\n    int x = 10;\n    int y = x++ + 20;\n    printf(\"%d,%d\",x,y);\n    return 0;\n}",
+    "options": [
+      "11,30",
+      "11,31",
+      "10,30",
+      "10,31"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In the above code, we are using a post-increment statement (x++), post-increment increases the value after evaluating the current expression. Thus, the value of y will be 30 and then x will be 11."
+  },
+  {
+    "id": 40,
+    "question": "Increment (++) and decrement (--) are the ___ operators in C?",
+    "code": "",
+    "options": [
+      "Unary",
+      "Binary",
+      "Ternary",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Increment (++) and decrement (--) are the unary operators. They need one operand to perform the operation."
+  },
+  {
+    "id": 41,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    unsigned char c=290;\n    printf(\"%d\",c);\n    return 0;\n}",
+    "options": [
+      "290",
+      "256",
+      "34",
+      "Garbage"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "290 is beyond the range of unsigned char. Its corresponding value printed is: (290 % (UCHAR_MAX +1) where UCHAR_MAX represents highest (maximum) value of unsigned char type of variable. The value of UCHAR_MAX=255. Thus it prints 290 % (UCHAR_MAX+1)=34"
+  },
+  {
+    "id": 42,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int a=0;\n    a=5||2|1;\n    printf(\"%d\",a);\n    return 0;\n}",
+    "options": [
+      "1",
+      "7",
+      "0",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Bitwise OR operator (|) has precedence over logical OR operator (||). Thus the expression 5 || 2 | 1 is actually 5 || (2 |1).\n\nNow,\n\n2= 0000 0010\n1= 0000 0001\n2|1= 0000 0011=3\n5 || 3 returns true as both are nonzero\nThus a=1"
+  },
+  {
+    "id": 43,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int x =-100;\n    -100;\n    printf(\"%d\",x);\n    return 0;\n}",
+    "options": [
+      "100",
+      "-100",
+      "0",
+      "Error"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The statement \"-100;\" is evaluated and this does not affect the value of \"x\"."
+  },
+  {
+    "id": 44,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int a,b,c;\n    a=0x10; b=010;\n    c=a+b;\n    printf(\"%d\",c);\n    return 0;\n}",
+    "options": [
+      "20",
+      "24",
+      "Garbage",
+      "Error"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "0x10 is hex value it's decimal value is 16 and 010 is an octal value it's decimal value is 8, hence answer will be 24."
+  },
+  {
+    "id": 45,
+    "question": "Which C keyword is used to extend the visibility of variables?",
+    "code": "",
+    "options": [
+      "extend",
+      "extends",
+      "extern",
+      "auto"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The \"extern: keyword used to define an extern variable, that can be accessed in any source file. i.e., extern is used to extend the visibility of variables in C language."
+  },
+  {
+    "id": 46,
+    "question": "What is the name of \"&\" operator in C?",
+    "code": "",
+    "options": [
+      "Ampersand",
+      "And",
+      "Address of",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The \"&\" operator is known as 'Address Of' operator which is used to access the address of a variable.\n\nC Conditional Statements MCQs"
+  },
+  {
+    "id": 47,
+    "question": "Which of the following are valid decision-making statements in C?",
+    "code": "",
+    "options": [
+      "if",
+      "switch",
+      "nested if",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "All valid decision-making statements in C program are:\n\nif statement\nif-else statement\nnested if statement\nswitch statement\nnested switch statement"
+  },
+  {
+    "id": 48,
+    "question": "Decision making in the C programming language is ___.",
+    "code": "",
+    "options": [
+      "Repeating the same statement multiple times",
+      "Executing a set of statements based on some condition",
+      "Providing a name of the block of code",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "Decision-making in C programming is executing a block of code to be executed by the program based on some condition."
+  },
+  {
+    "id": 49,
+    "question": "Which of the following is a true value in C programming?",
+    "code": "",
+    "options": [
+      "1",
+      "\"includehelp\"",
+      "! NULL",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "All non-zero and non-null values in C programming are true."
+  },
+  {
+    "id": 50,
+    "question": "Ternary operator in C programming is ___.",
+    "code": "",
+    "options": [
+      "if-else-if",
+      "? :",
+      "? ; ?",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "Ternary operator is used to execute expressions based on the given condition."
+  },
+  {
+    "id": 51,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    printf((43 > 43) ? \"value 1 is greater!\" : \"value 1 is not greater!\");\n    return 0;\n}",
+    "options": [
+      "value 1 is not greater",
+      "value 1 is greater",
+      "Error",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "question": "What is the correct syntax of if statement in C program?\nif(condition){",
+    "code": "",
+    "options": [
+      "}",
+      "if(condition) :",
+      "If { [condition] }",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "question": "The if statement is a conditional statement?",
+    "code": "",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The if statement is a conditional statement, i.e., the block is executed based on the given condition."
+  },
+  {
+    "id": 54,
+    "question": "When the condition of if statement is false, the flow of code will ___.",
+    "code": "",
+    "options": [
+      "go into the if block",
+      "Exit the program",
+      "Continue the code after skipping the if block",
+      "None of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "When the condition of if statement is false, the code after the if block will be executed and the if block code is skipped."
+  },
+  {
+    "id": 55,
+    "question": "What will be the result of the following condition?\n(! (25 > 25))",
+    "code": "",
+    "options": [
+      "True",
+      "False",
+      "Error",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "question": "Which statement is required to execute a block of code when the condition is false?",
+    "code": "",
+    "options": [
+      "for",
+      "if",
+      "else",
+      "All of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "In the if-else block, the if block is executed when condition is True and else block is executed when condition is false."
+  },
+  {
+    "id": 57,
+    "question": "Can the else statement exist without the if statement in C?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The else statement needs an if statement to execute the block."
+  },
+  {
+    "id": 58,
+    "question": "Which of these if...else block syntax is correct?\nif(condition){\n}\nelse {\n}\nif(condition){\n}\nelse(condition){\n}\nif{",
+    "code": "",
+    "options": [
+      "}",
+      "else {",
+      "}",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "question": "The if-elseif-else statement in C programming is used?",
+    "code": "",
+    "options": [
+      "Create multiple conditional statements",
+      "Return values",
+      "Loop in if-else block",
+      "All of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The if-elseif-else statement is a statement which contains multiple statements based on conditions."
+  },
+  {
+    "id": 60,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int marks = 43;\n    if (marks > 90)\n        printf(\"Grade : A \");\n    else if (marks > 75)\n        printf(\"Grade : B \");\n    else if (marks > 60)\n        printf(\"Grade : C \");\n    if (marks > 40)\n        printf(\"Grade : D \");\n    else\n        printf(\"Fail \");\n    return 0;\n}",
+    "options": [
+      "Grade : A",
+      "Grade : B",
+      "Grade : C",
+      "Grade : D"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "question": "How many expressions can be checked using if...elseif...else statement?",
+    "code": "",
+    "options": [
+      "100",
+      "1",
+      "Infinite",
+      "None of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "You can execute any number of expressions using if-elseif-else statements, each elseif statement containing one condition."
+  },
+  {
+    "id": 62,
+    "question": "Is it possible to nest if-else statements in C programming?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Nesting of if-else statements in C programming is possible."
+  },
+  {
+    "id": 63,
+    "question": "Which of the following syntax is correct for nested if-else statements?\nif(exp1){\n\tif(exp2){\n\t}\n}\nelse {\n\tif(exp3){\n\t}\n}\nif(exp1){",
+    "code": "",
+    "options": [
+      "}else {",
+      "}",
+      "if{}",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main(){\n    int n = 65;\n    if (n >= 75) {\n        if (n >= 95) {\n            printf(\"Excellent\");\n        }\n        else\n            printf(\"Pass\");\n    }\n    else\n        printf(\"Fail\");\n}",
+    "options": [
+      "Excellent",
+      "Pass",
+      "Fail",
+      "None of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "question": "Multiple values of the same variable can be tested using ___.",
+    "code": "",
+    "options": [
+      "switch",
+      "for",
+      "Function",
+      "All of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The switch statement in C is used to test for multiple values of a variable."
+  },
+  {
+    "id": 66,
+    "question": "Without a break statement in switch what will happen?",
+    "code": "",
+    "options": [
+      "All cases will work properly",
+      "Cases will fall through after matching the first check",
+      "Switch will throw error",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The break statement is used to terminate the current flow of code. And if it is not present in the switch statement, the cases will execute all cases after the matched case."
+  },
+  {
+    "id": 67,
+    "question": "When all cases are unmatched which case is matched in a switch statement?",
+    "code": "",
+    "options": [
+      "Default case",
+      "First case",
+      "No case",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The default case of switch statement is executed when no other case is matched."
+  },
+  {
+    "id": 68,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main(){\n    char grade = 'B';\n    switch (grade) {\n    case 'A':\n        printf(\"Excellent!\\n\");\n    case 'B':\n    case 'C':\n        printf(\"Well done\\n\");\n    case 'D':\n        printf(\"You passed\\n\");\n    case 'F':\n        printf(\"Better try again\\n\");\n        break;\n    default:\n        printf(\"Invalid grade\\n\");\n    }\n}",
+    "options": [
+      "Well done",
+      "You passed",
+      "Better try again",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "There is no break statement in case B, Case C, case D. the code will fall through executing all the print statements.\n\n4) C Control Statements MCQs"
+  },
+  {
+    "id": 69,
+    "question": "Loops in C programming are used to ___.",
+    "code": "",
+    "options": [
+      "Execute a statement based on a condition",
+      "Execute a block of code repeatedly",
+      "Create a variable",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "Loops in programming are used to execute a block of code repeatedly."
+  },
+  {
+    "id": 70,
+    "question": "Which of these is an exit-controlled loop?",
+    "code": "",
+    "options": [
+      "for",
+      "if",
+      "do...while",
+      "while"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The do...while loop check for a condition after executing the loop block once. Hence, it is called an exit-controlled loop."
+  },
+  {
+    "id": 71,
+    "question": "Which statements are used to change the execution sequence?",
+    "code": "",
+    "options": [
+      "Loop control statement",
+      "Function statement",
+      "Conditional statement",
+      "All of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Loop control statements in C are used to change the execution sequence of the loop."
+  },
+  {
+    "id": 72,
+    "question": "What will happen if the loop condition will never become false?",
+    "code": "",
+    "options": [
+      "Program will throw an error",
+      "Program will loop infinitely",
+      "Loop will not run",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "An infinite loop in a program is a condition when the loop continues when the loop continues to run infinitely because the condition never becomes false."
+  },
+  {
+    "id": 73,
+    "question": "Which of these statements is correct in case of while loop in C?",
+    "code": "",
+    "options": [
+      "Executes the block till the condition become false",
+      "Is an entry controlled loop",
+      "There might be condition when the loop will not execute at all",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "All of the above statements are true in the case of while loop. While loop is an entry-controlled loop, the block executes when the condition becomes false."
+  },
+  {
+    "id": 74,
+    "question": "Which of the following is valid syntax for creating a while loop?\nwhile{\n} (condition)\nwhile(condition){",
+    "code": "",
+    "options": [
+      "}",
+      "while{",
+      "}",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": ""
+  },
+  {
+    "id": 75,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main(){\n    int a = 11;\n    while (a < 20) {\n        printf(\"%d  \", a);\n        a += 2;\n    }\n    return 0;\n}",
+    "options": [
+      "11 13 15 17 19",
+      "11 12 13 14 15 16 17 18 19 20",
+      "11 13 15 17 19 21",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 76,
+    "question": "Which loop executes the block a specific number of times?",
+    "code": "",
+    "options": [
+      "while loop",
+      "for loop",
+      "do...while loop",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The for loop executes the block a specific number of times."
+  },
+  {
+    "id": 77,
+    "question": "Which of the following parts of the for loop can be eliminated in C?",
+    "code": "",
+    "options": [
+      "init",
+      "condition",
+      "increment",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "Syntax of for loop:\n\nfor(init, condition, increment){\n}\nInside the initialization statement (init), any of the three init or condition or increment can be eliminated i.e., all are optional. The loop can work without them also."
+  },
+  {
+    "id": 78,
+    "question": "When all parts of the for loop are eliminated, what will happen?",
+    "code": "",
+    "options": [
+      "For loop will not work",
+      "Infinite for loop",
+      "Error",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "On eliminating all the parts of a for loop an infinite for loop will run."
+  },
+  {
+    "id": 79,
+    "question": "When the condition of the do-while loop is false, how many times will it execute the code?",
+    "code": "",
+    "options": [
+      "0",
+      "1",
+      "Infinite",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The do-while loop is an exit-controlled loop, hence it will run at least once, even if the condition becomes false."
+  },
+  {
+    "id": 80,
+    "question": "Can a loop be nested in C programming?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Yes, the nesting of loop is possible in C programming language."
+  },
+  {
+    "id": 81,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main(){\n    int i, j;\n    for (i = 2; i < 10; i++) {\n        for (j = 2; j <= (i / j); j++)\n            if (!(i % j))\n                break;\n        if (j > (i / j))\n            printf(\"%d \", i);\n    }\n    return 0;\n}",
+    "options": [
+      "2 3 4 5 6 7 8 9",
+      "3 5 7 9",
+      "2 3 5 7",
+      "2 3 5 7 11"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": ""
+  },
+  {
+    "id": 82,
+    "question": "A string is terminated by ___.",
+    "code": "",
+    "options": [
+      "Newline ('\\n')",
+      "Null ('\\0')",
+      "Whitespace",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In C programming language, a string is a sequence of characters terminated with a null character \\0."
+  },
+  {
+    "id": 83,
+    "question": "Consider the below statement, can we assign a string to variable like this:",
+    "code": "",
+    "options": [
+      "char c[100];",
+      "c = \"C programming\";",
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "No, we cannot assign a string like this. Because string is a character array and array type is not assignable. To assign a string to the character array, we need to use strcpy() function."
+  },
+  {
+    "id": 84,
+    "question": "Which format specifier is used to read and print the string using printf() and scanf() in C?",
+    "code": "",
+    "options": [
+      "%c",
+      "%str",
+      "%p",
+      "%s"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "The format specifier \"%s\" is used to read and print the string using printf() and scanf() in C.\n\nExample:\n\n#include <stdio.h>\n\nint main()\n{\n    char name[30];\n\n    printf(\"Input name: \");\n    scanf(\"%s\", name);\n    printf(\"Given name is: %s\", name);\n\n    return 0;\n}\n\n/*\nOutput:\nInput name: Alvin\nGiven name is: Alvin\n*/"
+  },
+  {
+    "id": 85,
+    "question": "Which function is used to read a line of text including spaces from the user in C?",
+    "code": "",
+    "options": [
+      "scanf()",
+      "getc()",
+      "fgets()",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "In C programming language, the fgets() function can be used to read a line of text including spaces from the user.\n\nSyntax:\n\nfgets(variable_name, sizeof(size), stdin);"
+  },
+  {
+    "id": 86,
+    "question": "Which function is used to concatenate two strings in C?",
+    "code": "",
+    "options": [
+      "concat()",
+      "cat()",
+      "stringcat()",
+      "strcat()"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "In C programming language, the strcat() function is used to concatenate two strings.\n\nSyntax:\n\nstrcat(s1, s2);\nThis function concatenates string s2 onto the end of string s1."
+  },
+  {
+    "id": 87,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    char str1[] = { 'H', 'e', 'l', 'l', 'o' };\n    char str2[] = \"Hello\";\n    printf(\"%ld,%ld\", sizeof(str1), sizeof(str2));\n    return 0;\n}",
+    "options": [
+      "5,5",
+      "6,6",
+      "5,6",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "str1 is initialized with the characters and there are only 5 characters. Thus, the length of the str is 5. While, str2 is initialized with the string \"Hello\", when we initialized the string in this way - a null ('\\0') character is inserted after the string. Thus, the length of str2 is 6."
+  },
+  {
+    "id": 88,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main()\n{\n    char str1[] = \"Hello\";\n    char str2[10];\n    str2 = str1;\n    printf(\"%s,%s\", str1, str2);\n    return 0;\n}",
+    "options": [
+      "Hello,",
+      "Hello,Hello",
+      "Hello,HelloHello",
+      "Error"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "There will be a compilation error, because we cannot assign a string like this (str2 = str1). To resolve this issue, we have to use strcpy(str2,str1).\n\nThe output will be:\n\nmain.c:8:10: error: assignment to expression with array type\n    8 |     str2 = str1;\n      |          ^"
+  },
+  {
+    "id": 89,
+    "question": "What will be the output of the following C code? (If the input is \"Hello world\")",
+    "code": "#include <stdio.h>\nint main()\n{\n    char str[30];\n    scanf(\"%s\", str);\n    printf(\"%s\", str);\n    return 0;\n}",
+    "options": [
+      "Hello world",
+      "Hello",
+      "Hello world\\0",
+      "Error"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "When we read a string using the scanf() function, the input is terminated by the whitespace. Here, the input is \"Hello world\", so only \"Hello\" will be stored to str. Thus, the output will be \"Hello\"."
+  },
+  {
+    "id": 90,
+    "question": "Which function is used to compare two strings in C?",
+    "code": "",
+    "options": [
+      "strcmp()",
+      "strcmpi()",
+      "compare()",
+      "cmpi()"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The function strcmp() is used to compare two strings in C language.\n\nThe strcmp() is a built-in library function and is declared in <string.h> header file. This function takes two strings as arguments and compare these two strings lexicographically.\n\nSyntax:\n\nint strcmp(const char* str1, const char* str2);"
+  }
+]

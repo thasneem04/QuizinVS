@@ -1,0 +1,960 @@
+[
+  {
+    "id": 91,
+    "question": "Which function is used to compare two strings with ignoring case in C?",
+    "code": "",
+    "options": [
+      "strcmp()",
+      "strcmpi()",
+      "compare()",
+      "cmpi()"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The function strcmpi() is used to compare two strings with ignoring case in C language.\n\nThe strcmpi() is a built-in library function and is declared in <string.h> header file. This function takes two strings as arguments and compare these two strings, it is similar to strcmp() function but the only difference is that strcmpi() function is not case sensitive.\n\nSyntax:\n\nint strcmpi(const char* str1, const char* str2);\n6) C Arrays MCQs"
+  },
+  {
+    "id": 92,
+    "question": "Which is the correct syntax to declare an array in C?",
+    "code": "",
+    "options": [
+      "data_type array_name[array_size];",
+      "data_type array_name{array_size};",
+      "data_type array_name[];",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The correct syntax to declare an array in C is:\n\ndata_type array_name[array_size];"
+  },
+  {
+    "id": 93,
+    "question": "You can access elements of an array by ___.",
+    "code": "",
+    "options": [
+      "values",
+      "indices",
+      "memory addresses",
+      "All of the above"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "You can access elements of an array by indices. Array indices starts from 0 to array_size -1."
+  },
+  {
+    "id": 94,
+    "question": "Which is/are the correct syntax to initialize an array in C?",
+    "code": "",
+    "options": [
+      "data_type array_name[array_size] = {value1, value2, value3, \u2026};",
+      "data_type array_name[] = {value1, value2, value3, \u2026};",
+      "data_type array_name[array_size] = {};",
+      "Both A and B"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "Both the options A and B are correct to initialize an array.\n\nExample:\n\nint mark[5] = {19, 10, 8, 17, 9};\n// or\nint mark[] = {19, 10, 8, 17, 9};"
+  },
+  {
+    "id": 95,
+    "question": "Array elements are always stored in ___ memory locations.",
+    "code": "",
+    "options": [
+      "Random",
+      "Sequential",
+      "Both A and B",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "Array elements are always stored in sequential memory locations."
+  },
+  {
+    "id": 96,
+    "question": "Let x is an integer array with three elements having value 10, 20, and 30. What will be the output of the following statement?\nprintf(\"%u\",x);",
+    "code": "",
+    "options": [
+      "Prints the value of 0th element (i.e., 10)",
+      "Prints the garbage value",
+      "An error occurs",
+      "Print the address of the array (i.e., the address of first (0th) element"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "If we print the array (in this case, x). The output will be the memory address of the array (i.e., the address of first (0th) element."
+  },
+  {
+    "id": 97,
+    "question": "What will be the output of the following C program?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int x[5] = { 10, 20, 30 };\n    printf(\"%d\", x[3]);\n    return 0;\n}",
+    "options": [
+      "0",
+      "30",
+      "Garbage value",
+      "Error"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In C language, when an array is partially initialized at the time of declaration then the remaining elements of the array is initialized to 0 by default."
+  },
+  {
+    "id": 98,
+    "question": "What will be the output of the following C program?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int x[5] = { 10, 20, 30 };\n    printf(\"%d\", x[-1]);\n    return 0;\n}",
+    "options": [
+      "0",
+      "10",
+      "Garbage value",
+      "Error"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "C language compiler does not check array with its bounds, when an index is out of the range the garbage value is printed."
+  },
+  {
+    "id": 99,
+    "question": "What will be the output of the following C program?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int x[5] = { 10, 20, 30 };\n    printf(\"%ld\", sizeof(x)/sizeof(x[0]));\n    return 0;\n}",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The statement sizeof(x)/sizeof(x[0]) can be used to get the total numbers of elements, sizeof(x) will return the size of array while sizeof(x[0]) will return the size of first element i.e., size of the type. Their division will return the total number of elements."
+  },
+  {
+    "id": 100,
+    "question": "What will be the output of the following C program?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int x[5] = { 10, 20, 30 };\n    printf(\"%d\", x[3]);\n    return 0;\n}",
+    "options": [
+      "0",
+      "30",
+      "Garbage value",
+      "Error"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In C language, when an array is partially initialized at the time of declaration then the remaining elements of the array is initialized to 0 by default."
+  },
+  {
+    "id": 101,
+    "question": "What will be the output of the following C program?",
+    "code": "#include <stdio.h>\nint main()\n{\n    int x[5] = { 10, 20, 30 };\n    printf(\"%d\", x[-1]);\n    return 0;\n}",
+    "options": [
+      "0",
+      "10",
+      "Garbage value",
+      "Error"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "C language compiler does not check array with its bounds, when an index is out of the range the garbage value is printed."
+  },
+  {
+    "id": 102,
+    "question": "If we pass an array as an argument to a function, what actually gets passed?",
+    "code": "",
+    "options": [
+      "Value of elements in array",
+      "First element of the array",
+      "Base address of the array i.e., the address of the first element",
+      "Address of the last element of array"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "If we pass an array as an argument to a function \u2013 the base address of the array (the address of the first element) is passed to the function.\n\n7) C Structures and Union MCQs"
+  },
+  {
+    "id": 103,
+    "question": "Which of the following is the collection of different data types?",
+    "code": "",
+    "options": [
+      "structure",
+      "string",
+      "array",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In C programming language, a structure is a user-defined data type which is the collection of different data types."
+  },
+  {
+    "id": 104,
+    "question": "Which operator is used to access the member of a structure?",
+    "code": "",
+    "options": [
+      "-",
+      ">",
+      "*",
+      "."
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "The dot (.) operator is used to access the member of a structure."
+  },
+  {
+    "id": 105,
+    "question": "Which of these is a user-defined data type in C?",
+    "code": "",
+    "options": [
+      "int",
+      "union",
+      "char",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "Union is a user defined data type in C."
+  },
+  {
+    "id": 106,
+    "question": "\"A union can contain data of different data types\". True or False?",
+    "code": "",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Union is a user defined data structure which can store data variables of different data types."
+  },
+  {
+    "id": 107,
+    "question": "Which keyword is used to define a union?",
+    "code": "",
+    "options": [
+      "un",
+      "union",
+      "Union",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The union is defined using the keyword union."
+  },
+  {
+    "id": 108,
+    "question": "The size of a union is ___.",
+    "code": "",
+    "options": [
+      "Sum of sizes of all members",
+      "Predefined by the compiler",
+      "Equal to size of largest data type",
+      "None of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The size of the union is equal to the size of the largest data type declared in the union."
+  },
+  {
+    "id": 109,
+    "question": "All members of union ___.",
+    "code": "",
+    "options": [
+      "Stored in consecutive memory location",
+      "Share same memory location",
+      "Store at different location",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "All members of a union in C are stored at the same memory location."
+  },
+  {
+    "id": 110,
+    "question": "Which of the below statements is incorrect in case of union?",
+    "code": "",
+    "options": [
+      "Union is a user-defined data structure",
+      "All data share same memory",
+      "Union stores methods too",
+      "union keyword is used to initialize"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "Unions in C is a data structure which store data types but not the methods."
+  },
+  {
+    "id": 111,
+    "question": "The members of union can be accessed using ___.",
+    "code": "",
+    "options": [
+      "Dot Operator (.)",
+      "And Operator (&)",
+      "Asterisk Operator (*)",
+      "Right Shift Operator (>)"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The dot operator (.) is used to access members of a union."
+  },
+  {
+    "id": 112,
+    "question": "In which case union is better than structure?",
+    "code": "",
+    "options": [
+      "Less memory is available",
+      "Faster compilation is required",
+      "When functions are included",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 113,
+    "question": "Which is the correct syntax to create a union?\nunion union_name {\n};\nunion union_name {\n}",
+    "code": "",
+    "options": [
+      "union union_name (",
+      ");",
+      "Union union_name (",
+      ")"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 114,
+    "question": "What will be the output of the following C program?",
+    "code": "#include <stdio.h>\nunion values {\n    int val1;\n    char val2;\n} myVal;\nint main()\n{\n    myVal.val1 = 66;\n    printf(\"val1 = %p\", &myVal.val1);\n    printf(\"\\nval2 = %p\", &myVal.val2);\n    return 0;\n}\nval1 = 0x54ac88dd2012\nval2 = 0x55ac76dd2014",
+    "options": [
+      "Error",
+      "val1 = 0x55ac76dd2014",
+      "val2 = 0x55ac76dd2014",
+      "Exception"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": ""
+  },
+  {
+    "id": 115,
+    "question": "What is a function in C?",
+    "code": "",
+    "options": [
+      "User defined data type",
+      "Block of code which can be reused",
+      "Declaration syntax",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "Function in C is a block of code which can be reused."
+  },
+  {
+    "id": 116,
+    "question": "Functions in C can accept multiple parameters. True or False?",
+    "code": "",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Functions in C programming can accept multiple parameters."
+  },
+  {
+    "id": 117,
+    "question": "Which keyword is used to return values from function?",
+    "code": "",
+    "options": [
+      "Return",
+      "Value",
+      "Return type",
+      "All of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The return in declaration is initialized using return type."
+  },
+  {
+    "id": 118,
+    "question": "Which of these is not a valid parameter passing method in C?",
+    "code": "",
+    "options": [
+      "Call by value",
+      "Call by reference",
+      "Call by pointer",
+      "All of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "Valid parameter passing method in C is:\n\nCall by value\nCall by reference"
+  },
+  {
+    "id": 119,
+    "question": "A C program contains ___.",
+    "code": "",
+    "options": [
+      "At least one function",
+      "No function",
+      "No value from command line",
+      "All of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The main() function is required in the C program."
+  },
+  {
+    "id": 120,
+    "question": "A recursive function in C ___.",
+    "code": "",
+    "options": [
+      "Call itself again and again",
+      "Loop over a parameter",
+      "Return multiple values",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Recursive function in C is a function which calls itself again and again."
+  },
+  {
+    "id": 121,
+    "question": "The scope of a function is limited to?",
+    "code": "",
+    "options": [
+      "Current block",
+      "Only function",
+      "Whole file",
+      "Directory"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The scope of a function is limited to the file it is declared in."
+  },
+  {
+    "id": 122,
+    "question": "Which of the below syntax is the correct way of declaring a function?\nreturn function_name () {\n}\ndata_type function_name (parameter) {",
+    "code": "",
+    "options": [
+      "}",
+      "Void function_name (",
+      ")",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": ""
+  },
+  {
+    "id": 123,
+    "question": "The sqrt() function is used to calculate which value?",
+    "code": "",
+    "options": [
+      "Square",
+      "Square of reverse bits",
+      "Square root",
+      "None of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The sqrt() method in C is used to calculate the square root of a number."
+  },
+  {
+    "id": 124,
+    "question": "What will be the output of the following C program?",
+    "code": "#include <stdio.h>\nint myFunc(int x){\n    return (--x);\n}\nint main(){\n    int a = myFunc(13);\n    printf(\"%d\", a);\n    return 0;\n}",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "Error"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": ""
+  },
+  {
+    "id": 125,
+    "question": "Before using a pointer variable, it should be ___.",
+    "code": "",
+    "options": [
+      "Declared",
+      "Initialized",
+      "Both A. and B.",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "A pointer variable should be declared and initialized before the using."
+  },
+  {
+    "id": 126,
+    "question": "An uninitialized pointer in C is called ___.",
+    "code": "",
+    "options": [
+      "Void pointer",
+      "Empty pointer",
+      "Invalid pointer",
+      "Wild pointer"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "An uninitialized pointer in C is called wild pointer. Since, the pointer is initialized it may lead a program to behave wrongly or to crash."
+  },
+  {
+    "id": 127,
+    "question": "___ is a pointer that occurs at the time when the object is de-allocated from memory without modifying the value of the pointer.",
+    "code": "",
+    "options": [
+      "Dangling pointer",
+      "Wild pointer",
+      "Void pointer",
+      "Null pointer"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "A dangling pointer is a pointer that occurs at the time when the object is de-allocated from memory without modifying the value of the pointer."
+  },
+  {
+    "id": 128,
+    "question": "A ___ can be assigned the address of any data type.",
+    "code": "",
+    "options": [
+      "Dangling pointer",
+      "Wild pointer",
+      "Void pointer",
+      "Null pointer"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "A void pointer can be assigned the address of any data type."
+  },
+  {
+    "id": 129,
+    "question": "Which pointer is called general-purpose pointer?",
+    "code": "",
+    "options": [
+      "Dangling pointer",
+      "Wild pointer",
+      "Void pointer",
+      "Null pointer"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "A void pointer is called general-purpose, because it can be used with any type of variable."
+  },
+  {
+    "id": 130,
+    "question": "Pointer arithmetic is not possible on ___.",
+    "code": "",
+    "options": [
+      "Integer pointers",
+      "Float pointers",
+      "Character pointers",
+      "Void pointers"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "Pointer arithmetic is not possible on void pointers due to lack of concrete value and size."
+  },
+  {
+    "id": 131,
+    "question": "Comment on the following pointer declaration?\nint *p, x;",
+    "code": "",
+    "options": [
+      "p is a pointer to integer, x is not",
+      "p and x, both are pointers to integer",
+      "p is pointer to integer, x may or may not be",
+      "p and x both are not pointers to integer"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "In the above given statement, variable p is a pointer to integer, while x is an integer variable."
+  },
+  {
+    "id": 132,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main(){\n    int x = 10, *ptr;\n    ptr = &x;\n    *ptr = 20;\n    printf(\"%d\", x);\n}",
+    "options": [
+      "10",
+      "20",
+      "Error",
+      "A garbage value"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In the above program, x contains 10 and ptr is a pointer to x. We are changing the value of x with the help of pointer. Thus, the value will be changed and it will be 20."
+  },
+  {
+    "id": 133,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\nint main(){\n    char* ptr;\n    ptr = \"IncludeHelp\";\n    printf(\"%c\", *&*ptr);\n    return 0;\n}",
+    "options": [
+      "IncludeHelp",
+      "I",
+      "Some address",
+      "Error"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In the above program, in printf statement \u2013 we are using two symbols those are * and &. The * is a dereference operator, and the & is a reference operator. These symbols can be used any number of times. Here ptr points to the first character in the string \"IncludeHelp\". *ptr dereferences it and so its value is I. Again & references it to an address and * dereferences it to the value I."
+  },
+  {
+    "id": 134,
+    "question": "What is the correct syntax to declare pointer to pointer i.e., double pointer?",
+    "code": "",
+    "options": [
+      "type **pointer_name;",
+      "type *&pointer_name;",
+      "type *(*pointer_name);",
+      "type **(pointer_name);"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The correct syntax syntax to declare pointer to pointer i.e., double pointer is:\n\ntype **pointer_name;\nExample:\n\nint **ptr; //declaration double pointer"
+  },
+  {
+    "id": 135,
+    "question": "What is ptr in the given statement?\nint (*ptr)[5];",
+    "code": "",
+    "options": [
+      "ptr is an array of 5 pointers",
+      "ptr is a simple integer array",
+      "ptr is a pointer to a 5 elements integer array",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "In the above statement, ptr is a pointer to a 5 elements integer array."
+  },
+  {
+    "id": 136,
+    "question": "What is the correct syntax to declare a pointer to a constant?",
+    "code": "",
+    "options": [
+      "const type *pointer_name;",
+      "type const *pointer_name;",
+      "Both A. and B.",
+      "None of the above"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The correct syntax to declare a pointer to a constant is:\n\nconst type *pointer_name;\n10) C File Handling MCQs"
+  },
+  {
+    "id": 137,
+    "question": "Which function is used to open a file in C?",
+    "code": "",
+    "options": [
+      "open()",
+      "fopen()",
+      "file_open()",
+      "fileopen()"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In C programming language, the fopen() function is used to open a file.\n\nSyntax:\n\nptr = fopen(\"fileopen\",\"mode\");\nWhere, fileopen is the name of the file, and mode is the mode of the file."
+  },
+  {
+    "id": 138,
+    "question": "Which character(s) is/are used to open a binary file in append mode in C?",
+    "code": "",
+    "options": [
+      "a",
+      "b",
+      "ba",
+      "ab"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "The characters \"ab\" opens a binary file in append mode.\n\nSyntax:\n\nptr = fopen(\"fileopen\",\"ab\");"
+  },
+  {
+    "id": 139,
+    "question": "Which character(s) is/are used to open a binary file in reading and writing mode in C?",
+    "code": "",
+    "options": [
+      "rw",
+      "rwb",
+      "rb+",
+      "rwb"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The characters \"rb+\" opens a binary file in reading and writing mode.\n\nSyntax:\n\nptr = fopen(\"fileopen\",\"rb+\");"
+  },
+  {
+    "id": 140,
+    "question": "Which is the correct syntax to declare a file pointer in C?",
+    "code": "",
+    "options": [
+      "File *file_pointer;",
+      "FILE *file_pointer;",
+      "File file_pointer;",
+      "FILE *file_pointer;"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The correct syntax to declare a file pointer in C is:\n\nFILE *file_pointer;"
+  },
+  {
+    "id": 141,
+    "question": "Which function is used to close an opened file in C?",
+    "code": "",
+    "options": [
+      "close()",
+      "fclose()",
+      "file_close()",
+      "fileclose()"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In C programming language, the fclose() function is used to close an opened file.\n\nSyntax:\n\nfclose(file_pointer);"
+  },
+  {
+    "id": 142,
+    "question": "Function fwrite() works with ___.",
+    "code": "",
+    "options": [
+      "Text files",
+      "Binary files",
+      "Both A. and B.",
+      "None of the above"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "Function fwrite() works with binary files. The file should be opened/created in binary mode."
+  },
+  {
+    "id": 143,
+    "question": "What is the value of EOF in C?",
+    "code": "",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "Null"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The EOF stands for End of File which is a Macro defined in stdio.h header file. With the GNU C Library, EOF is -1. In other libraries, its value may be some other negative number."
+  },
+  {
+    "id": 144,
+    "question": "Which function checks the end-of-file indicator for the given stream in C?",
+    "code": "",
+    "options": [
+      "eof()",
+      "EOF",
+      "feof()",
+      "None of the above"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The C library function feof() checks the end-of-file indicator for the given stream.\n\nSyntax:\n\nint feof(FILE *stream);"
+  },
+  {
+    "id": 145,
+    "question": "Which function is used to seek the file pointer position in C?",
+    "code": "",
+    "options": [
+      "seek()",
+      "fseek()",
+      "fileseek()",
+      "fmove()"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In C programming language, the fseek() function is used to seek the file pointer position.\n\nSyntax:\n\nint fseek(FILE *file_pointer, long int offset, int whence);\nWhere,\n\nfile_pointer\u2212 This is the pointer to a FILE object that identifies the stream.\noffset \u2212 This is the number of bytes to offset from whence.\nwhence \u2212 This is the position from where offset is added, the value of this parameter may SEEK_SET, SEEK_CUR, or SEEK_END."
+  },
+  {
+    "id": 146,
+    "question": "Which function is used to delete an existing file in C?",
+    "code": "",
+    "options": [
+      "delete()",
+      "fremove()",
+      "frem()",
+      "remove()"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "In C programming language, the remove() function is used to delete an existing file.\n\nSyntax:\n\nint remove(const char *filename);\nWhere, filename is the name of the file to be removed.\n\n11) C Preprocessor MCQs"
+  },
+  {
+    "id": 147,
+    "question": "What is CPP in C programming?",
+    "code": "",
+    "options": [
+      "C processing platform",
+      "C PreProcessor",
+      "C pre-platform",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "In C programming, C preprocessors are referred to as CPP."
+  },
+  {
+    "id": 148,
+    "question": "Which symbol is used to begin a preprocessor?",
+    "code": "",
+    "options": [
+      "@",
+      "!",
+      "#",
+      "All of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "All preprocessor commands begin with a hash symbol (#)."
+  },
+  {
+    "id": 149,
+    "question": "Which of these is a valid preprocessor in C?",
+    "code": "",
+    "options": [
+      "#include",
+      "#if",
+      "#error",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": ""
+  },
+  {
+    "id": 150,
+    "question": "(\\) operator in C is ___.",
+    "code": "",
+    "options": [
+      "Macro continuation operator",
+      "Stringize operator",
+      "Tokenizer",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "Macro continuation (/) operator is used to continue a macro which is too long for a single line."
+  },
+  {
+    "id": 151,
+    "question": "Which operator is used to stringize variables in C?",
+    "code": "",
+    "options": [
+      "/",
+      "&",
+      "*",
+      "#"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "# Operator is used to stringize variables in C."
+  },
+  {
+    "id": 152,
+    "question": "What will be the output of the following C code?",
+    "code": "#include <stdio.h>\n#define message_for(a, b) \\\n    printf(\"Learn \" #a \" programming language at \" #b)\nint main(void){\n    message_for(python, includehelp);\n    return 0;\n}",
+    "options": [
+      "Learn python programming language at includehelp",
+      "Learn #a programming language at #b",
+      "Learn programming language at",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": ""
+  },
+  {
+    "id": 153,
+    "question": "Is it possible in a C program to merge two tokens into one token?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "The ### preprocessor in C is used to merge two tokens to one."
+  },
+  {
+    "id": 154,
+    "question": "Which of these is not a valid preprocessor in C?",
+    "code": "",
+    "options": [
+      "\\",
+      "?",
+      "###",
+      "None of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "\\ and ### are both valid preprocessors in C."
+  },
+  {
+    "id": 155,
+    "question": "Header files ___.",
+    "code": "",
+    "options": [
+      "Contain function declarations",
+      "Can be included to a program",
+      "End with .h extension",
+      "All of these"
+    ],
+    "correctAnswer": 3,
+    "correctOption": "D",
+    "explanation": "All statements are correct. The header files are special files included in a program that contain functions and macros which can be imported and used in the code. The extension of header files is \".h\"."
+  },
+  {
+    "id": 156,
+    "question": "Can programmers create their own header files?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "A header file can be created by a programmer with some function that she needs to use in other files as well."
+  },
+  {
+    "id": 157,
+    "question": "Which of these is valid syntax to include a header in C?",
+    "code": "",
+    "options": [
+      "#include <header>",
+      "#include \"header\"",
+      "Both A and B",
+      "All of these"
+    ],
+    "correctAnswer": 2,
+    "correctOption": "C",
+    "explanation": "The valid syntaxes to include a header file to a program in C are:\n\n#include <header>\n#include \"header\""
+  },
+  {
+    "id": 158,
+    "question": "What will happen if a header file is included in a program twice?",
+    "code": "",
+    "options": [
+      "Program will throw an error",
+      "Program will throw an exception",
+      "Program will run normally",
+      "None of these"
+    ],
+    "correctAnswer": 0,
+    "correctOption": "A",
+    "explanation": "When the same header is included twice in the program, the compiler will throw an error as its teens to process it twice."
+  },
+  {
+    "id": 159,
+    "question": "Which syntax is correct to include a specific preprocessor based on configuration?",
+    "code": "",
+    "options": [
+      "#defif system1 <system.h>",
+      "#include system1 \"system.h\"",
+      "import <system.h> if system1",
+      "All of these"
+    ],
+    "correctAnswer": 1,
+    "correctOption": "B",
+    "explanation": "The correct way to include a specific preprocessor based on configuration is known as computed include is:\n\n#include system1 \"system.h\""
+  }
+]
