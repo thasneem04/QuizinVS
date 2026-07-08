@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "What is heap fragmentation?",
+    "options": [
+      "Compilation of multiple files",
+      "Free memory split into small unusable blocks",
+      "A stack overflow",
+      "Copying memory to disk"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Heap fragmentation occurs when free memory becomes divided into many small blocks, making large allocations difficult.",
+    "difficulty": "Hard",
+    "topic": "Heap Fragmentation"
+  },
+  {
+    "id": 42,
+    "question": "Which practice helps reduce memory leaks in large C programs?",
+    "options": [
+      "Ignore allocated pointers",
+      "Match every allocation with exactly one free()",
+      "Call free() repeatedly",
+      "Avoid NULL checks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Every successful malloc(), calloc(), or realloc() should have one corresponding free() when the memory is no longer needed.",
+    "difficulty": "Medium",
+    "topic": "Memory Leaks"
+  },
+  {
+    "id": 43,
+    "question": "What is the primary advantage of allocating memory dynamically?",
+    "options": [
+      "Memory size can be decided at runtime",
+      "Programs compile faster",
+      "Variables become global",
+      "Pointers are not required"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dynamic memory allocation allows programs to request memory during execution based on current requirements.",
+    "difficulty": "Easy",
+    "topic": "Dynamic Memory Allocation"
+  },
+  {
+    "id": 44,
+    "question": "Which situation is most likely to waste memory?",
+    "options": [
+      "Freeing memory after use",
+      "Allocating far more memory than required",
+      "Checking for NULL",
+      "Using sizeof()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Over-allocation wastes heap memory and can reduce the memory available to the rest of the program.",
+    "difficulty": "Medium",
+    "topic": "Memory Optimization"
+  },
+  {
+    "id": 45,
+    "question": "What is the safest order when releasing dynamically allocated memory?",
+    "options": [
+      "Set pointer to NULL, then call free()",
+      "Call free(), then set the pointer to NULL",
+      "Call realloc(), then free()",
+      "Call malloc() again"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Release the allocated memory first, then assign NULL to the pointer to reduce the chance of accidental reuse.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 46,
+    "question": "Why is checking the return value of malloc() important?",
+    "options": [
+      "To improve execution speed",
+      "malloc() may return NULL if allocation fails",
+      "To initialize memory",
+      "To avoid using sizeof()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Using a NULL pointer returned by malloc() without checking can lead to crashes.",
+    "difficulty": "Easy",
+    "topic": "Allocation Failure"
+  },
+  {
+    "id": 47,
+    "question": "Which tool is commonly used to detect memory leaks in C programs on Linux?",
+    "options": [
+      "Valgrind",
+      "Photoshop",
+      "Git",
+      "Make"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Valgrind is widely used to detect memory leaks, invalid memory accesses, and other memory-related issues.",
+    "difficulty": "Hard",
+    "topic": "Debugging Tools"
+  },
+  {
+    "id": 48,
+    "question": "Which coding habit improves dynamic memory reliability?",
+    "options": [
+      "Avoid compiler warnings",
+      "Initialize pointers and validate them before use",
+      "Use uninitialized pointers",
+      "Free random addresses"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Initializing pointers and validating them before dereferencing helps prevent undefined behavior.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 49,
+    "question": "Which statement about dynamic memory is true?",
+    "options": [
+      "The operating system automatically frees every allocation immediately",
+      "Programmers are responsible for releasing allocated heap memory",
+      "Heap memory disappears after each function call",
+      "malloc() allocates memory on the stack"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In C, the programmer must manage heap memory manually by calling free() when appropriate.",
+    "difficulty": "Easy",
+    "topic": "Heap Memory"
+  },
+  {
+    "id": 50,
+    "question": "Which practice is recommended for writing reliable memory-safe C programs?",
+    "options": [
+      "Ignore allocation failures",
+      "Free memory exactly once, check pointers, and avoid out-of-bounds access",
+      "Use wild pointers",
+      "Call free() multiple times on the same pointer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Careful allocation, pointer validation, proper deallocation, and bounds checking are key practices for reliable C programs.",
+    "difficulty": "Hard",
+    "topic": "Interview Best Practices"
+  }
+]

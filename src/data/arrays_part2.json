@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "When an array is passed to a function in C, what is actually passed?",
+    "options": [
+      "A copy of the entire array",
+      "The address of the first element",
+      "Only the last element",
+      "The array size automatically"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In most function calls, the array name decays to a pointer to its first element.",
+    "difficulty": "Medium",
+    "topic": "Arrays and Functions"
+  },
+  {
+    "id": 12,
+    "question": "Which function parameter correctly accepts an integer array?",
+    "options": [
+      "void fun(int arr[])",
+      "void fun(int arr)",
+      "void fun(array arr)",
+      "void fun(int)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Arrays are commonly received as int arr[] or int *arr in function parameters.",
+    "difficulty": "Easy",
+    "topic": "Function Parameters"
+  },
+  {
+    "id": 13,
+    "question": "For int arr[5], sizeof(arr) returns:",
+    "options": [
+      "Size of one integer",
+      "Size of the entire array",
+      "Address of the array",
+      "Number of elements"
+    ],
+    "correctAnswer": 1,
+    "explanation": "sizeof(arr) returns the total bytes occupied by the array.",
+    "difficulty": "Medium",
+    "topic": "sizeof"
+  },
+  {
+    "id": 14,
+    "question": "Inside a function, what does sizeof(arr) return when arr is declared as int arr[] parameter?",
+    "options": [
+      "Total array size",
+      "Pointer size",
+      "Number of elements",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Array parameters decay to pointers, so sizeof(arr) gives the pointer size inside the function.",
+    "difficulty": "Hard",
+    "topic": "sizeof"
+  },
+  {
+    "id": 15,
+    "question": "Which searching technique checks elements one by one?",
+    "options": [
+      "Binary Search",
+      "Linear Search",
+      "Interpolation Search",
+      "Hash Search"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Linear Search compares the target with each element until it is found or the array ends.",
+    "difficulty": "Easy",
+    "topic": "Linear Search"
+  },
+  {
+    "id": 16,
+    "question": "Binary Search requires the array to be:",
+    "options": [
+      "Random",
+      "Sorted",
+      "Reversed",
+      "2D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Binary Search works correctly only on sorted arrays.",
+    "difficulty": "Medium",
+    "topic": "Binary Search"
+  },
+  {
+    "id": 17,
+    "question": "Which loop is commonly used to find the maximum element in an array?",
+    "options": [
+      "A single traversal using for loop",
+      "Nested loops only",
+      "switch statement",
+      "goto"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A single traversal comparing each element with the current maximum is sufficient.",
+    "difficulty": "Easy",
+    "topic": "Maximum Element"
+  },
+  {
+    "id": 18,
+    "question": "What is the output?\nint arr[]={2,4,6,8};\nprintf(\"%d\", *(arr+2));",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctAnswer": 2,
+    "explanation": "arr+2 points to the third element. Dereferencing it prints 6.",
+    "difficulty": "Medium",
+    "topic": "Arrays and Pointers"
+  },
+  {
+    "id": 19,
+    "question": "Which statement is true about array names in C?",
+    "options": [
+      "They are modifiable pointers",
+      "They usually decay to pointers to the first element",
+      "They store array length",
+      "They are keywords"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In most expressions, an array name decays to a pointer to its first element.",
+    "difficulty": "Medium",
+    "topic": "Arrays and Pointers"
+  },
+  {
+    "id": 20,
+    "question": "Which is the time complexity of Linear Search in the worst case?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n\u00b2)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In the worst case, every element must be checked, resulting in O(n) time complexity.",
+    "difficulty": "Medium",
+    "topic": "Searching"
+  }
+]

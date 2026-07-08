@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "What is recursion?",
+    "options": [
+      "Calling another program",
+      "A function calling itself",
+      "Using global variables",
+      "Loop unrolling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Recursion is a technique where a function calls itself to solve smaller instances of a problem.",
+    "difficulty": "Easy",
+    "topic": "Recursion"
+  },
+  {
+    "id": 22,
+    "question": "Why is a base case necessary in recursion?",
+    "options": [
+      "To increase speed",
+      "To stop recursive calls",
+      "To allocate memory",
+      "To declare variables"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Without a base case, recursion continues indefinitely and can cause a stack overflow.",
+    "difficulty": "Easy",
+    "topic": "Base Case"
+  },
+  {
+    "id": 23,
+    "question": "What happens if a recursive function has no terminating condition?",
+    "options": [
+      "Compilation error",
+      "Infinite recursion leading to stack overflow",
+      "Returns NULL",
+      "Runs only once"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The recursive calls continue until the call stack is exhausted.",
+    "difficulty": "Medium",
+    "topic": "Stack Overflow"
+  },
+  {
+    "id": 24,
+    "question": "What is the output?\nint fun(int n){ if(n==0) return 0; return n+fun(n-1);} printf(\"%d\",fun(3));",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "9"
+    ],
+    "correctAnswer": 2,
+    "explanation": "fun(3)=3+2+1+0=6.",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 25,
+    "question": "Which approach usually uses less memory?",
+    "options": [
+      "Recursion",
+      "Iteration",
+      "Both always use the same",
+      "Depends only on compiler"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Iteration generally avoids the extra call stack used by recursion.",
+    "difficulty": "Medium",
+    "topic": "Recursion vs Iteration"
+  },
+  {
+    "id": 26,
+    "question": "What is tail recursion?",
+    "options": [
+      "Recursive call is the last operation",
+      "Function calls itself twice",
+      "Uses loops",
+      "Returns multiple values"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In tail recursion, no computation remains after the recursive call returns.",
+    "difficulty": "Hard",
+    "topic": "Tail Recursion"
+  },
+  {
+    "id": 27,
+    "question": "Direct recursion means:",
+    "options": [
+      "One function calls itself",
+      "Two functions call each other",
+      "A loop calls itself",
+      "main() calls itself only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A function directly invokes itself.",
+    "difficulty": "Medium",
+    "topic": "Direct Recursion"
+  },
+  {
+    "id": 28,
+    "question": "Indirect recursion occurs when:",
+    "options": [
+      "A function calls itself immediately",
+      "Two or more functions call each other recursively",
+      "A function uses a loop",
+      "A pointer calls a function"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Example: A() calls B(), and B() calls A().",
+    "difficulty": "Hard",
+    "topic": "Indirect Recursion"
+  },
+  {
+    "id": 29,
+    "question": "Which data structure supports recursive function calls?",
+    "options": [
+      "Queue",
+      "Heap",
+      "Call Stack",
+      "Array"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Each recursive call creates a new stack frame on the call stack.",
+    "difficulty": "Medium",
+    "topic": "Call Stack"
+  },
+  {
+    "id": 30,
+    "question": "When should recursion generally be preferred?",
+    "options": [
+      "When the problem has a natural recursive structure",
+      "For every problem",
+      "To replace all loops",
+      "Only for sorting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Problems such as tree traversal naturally fit recursive solutions.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  }
+]

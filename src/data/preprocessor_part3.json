@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "Which preprocessor directive is commonly used to provide compiler-specific instructions?",
+    "options": [
+      "#pragma",
+      "#error",
+      "#line",
+      "#define"
+    ],
+    "correctAnswer": 0,
+    "explanation": "#pragma is used to issue compiler-specific instructions such as controlling warnings or structure packing.",
+    "difficulty": "Easy",
+    "topic": "#pragma"
+  },
+  {
+    "id": 22,
+    "question": "Which directive intentionally stops compilation and displays a custom error message?",
+    "options": [
+      "#pragma",
+      "#line",
+      "#error",
+      "#ifdef"
+    ],
+    "correctAnswer": 2,
+    "explanation": "#error generates a compilation error with a programmer-defined message.",
+    "difficulty": "Easy",
+    "topic": "#error"
+  },
+  {
+    "id": 23,
+    "question": "What is the purpose of the #line directive?",
+    "options": [
+      "Changes the current line number and file name reported by the compiler",
+      "Includes another source file",
+      "Defines a macro",
+      "Optimizes generated code"
+    ],
+    "correctAnswer": 0,
+    "explanation": "#line modifies the line number (and optionally file name) used in compiler diagnostics.",
+    "difficulty": "Medium",
+    "topic": "#line"
+  },
+  {
+    "id": 24,
+    "question": "Which predefined macro expands to the current source code line number?",
+    "options": [
+      "__DATE__",
+      "__TIME__",
+      "__LINE__",
+      "__FILE__"
+    ],
+    "correctAnswer": 2,
+    "explanation": "__LINE__ expands to the current line number in the source file.",
+    "difficulty": "Easy",
+    "topic": "Predefined Macros"
+  },
+  {
+    "id": 25,
+    "question": "Which predefined macro expands to the compilation date?",
+    "options": [
+      "__DATE__",
+      "__TIME__",
+      "__FILE__",
+      "__LINE__"
+    ],
+    "correctAnswer": 0,
+    "explanation": "__DATE__ expands to the date when the source file was compiled.",
+    "difficulty": "Easy",
+    "topic": "Predefined Macros"
+  },
+  {
+    "id": 26,
+    "question": "Which predefined macro expands to the compilation time?",
+    "options": [
+      "__TIME__",
+      "__FILE__",
+      "__DATE__",
+      "__LINE__"
+    ],
+    "correctAnswer": 0,
+    "explanation": "__TIME__ expands to the time at which compilation occurred.",
+    "difficulty": "Easy",
+    "topic": "Predefined Macros"
+  },
+  {
+    "id": 27,
+    "question": "What does the predefined macro __STDC__ indicate?",
+    "options": [
+      "The program uses dynamic memory",
+      "The compiler conforms to the C standard",
+      "The operating system is Linux",
+      "The code is optimized"
+    ],
+    "correctAnswer": 1,
+    "explanation": "__STDC__ is defined by conforming C compilers to indicate compliance with the C standard.",
+    "difficulty": "Medium",
+    "topic": "Predefined Macros"
+  },
+  {
+    "id": 28,
+    "question": "Which directive is most appropriate for displaying a message when a required macro is missing?",
+    "options": [
+      "#pragma",
+      "#error",
+      "#line",
+      "#include"
+    ],
+    "correctAnswer": 1,
+    "explanation": "#error allows developers to stop compilation with a descriptive message if required conditions are not met.",
+    "difficulty": "Medium",
+    "topic": "#error"
+  },
+  {
+    "id": 29,
+    "question": "Which predefined macro contains the current source file name?",
+    "options": [
+      "__TIME__",
+      "__DATE__",
+      "__LINE__",
+      "__FILE__"
+    ],
+    "correctAnswer": 3,
+    "explanation": "__FILE__ expands to a string containing the name of the current source file.",
+    "difficulty": "Easy",
+    "topic": "Predefined Macros"
+  },
+  {
+    "id": 30,
+    "question": "Which of the following is a predefined macro provided by the C preprocessor?",
+    "options": [
+      "__VERSION__",
+      "__FILE__",
+      "__AUTHOR__",
+      "__CODE__"
+    ],
+    "correctAnswer": 1,
+    "explanation": "__FILE__ is a standard predefined macro. The other options are not part of the C standard.",
+    "difficulty": "Medium",
+    "topic": "Predefined Macros"
+  }
+]

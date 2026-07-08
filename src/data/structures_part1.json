@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What is a structure in C?",
+    "options": [
+      "A collection of variables of different data types",
+      "An array of integers",
+      "A function",
+      "A pointer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A structure groups related variables of different data types under one name.",
+    "difficulty": "Easy",
+    "topic": "Structures"
+  },
+  {
+    "id": 2,
+    "question": "Which keyword is used to define a structure?",
+    "options": [
+      "class",
+      "struct",
+      "record",
+      "union"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The struct keyword is used to define a structure in C.",
+    "difficulty": "Easy",
+    "topic": "Structure Declaration"
+  },
+  {
+    "id": 3,
+    "question": "Which declaration creates a structure variable?",
+    "options": [
+      "struct Student s;",
+      "Student s;",
+      "structure Student s;",
+      "struct = Student;"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After defining a structure, variables are declared using 'struct StructureName variable;'.",
+    "difficulty": "Easy",
+    "topic": "Structure Variable"
+  },
+  {
+    "id": 4,
+    "question": "Which operator is used to access structure members?",
+    "options": [
+      "->",
+      ".",
+      "::",
+      ":"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The dot (.) operator accesses members of a structure variable.",
+    "difficulty": "Easy",
+    "topic": "Member Access"
+  },
+  {
+    "id": 5,
+    "question": "Which operator is used to access members through a structure pointer?",
+    "options": [
+      ".",
+      "->",
+      "*",
+      "&"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The arrow operator (->) is used with pointers to structures.",
+    "difficulty": "Easy",
+    "topic": "Structure Pointer"
+  },
+  {
+    "id": 6,
+    "question": "Can a structure contain members of different data types?",
+    "options": [
+      "Yes",
+      "No",
+      "Only integers",
+      "Only pointers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Structures are designed to hold heterogeneous data.",
+    "difficulty": "Easy",
+    "topic": "Structures"
+  },
+  {
+    "id": 7,
+    "question": "What is the output?\nstruct A{int x;};\nstruct A a={10};\nprintf(\"%d\",a.x);",
+    "options": [
+      "0",
+      "1",
+      "10",
+      "Compilation Error"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The member x is initialized to 10.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 8,
+    "question": "A structure can contain:",
+    "options": [
+      "Arrays",
+      "Pointers",
+      "Other structures",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Structures may contain arrays, pointers, and nested structures.",
+    "difficulty": "Medium",
+    "topic": "Structure Members"
+  },
+  {
+    "id": 9,
+    "question": "Which header file is required only to use structures?",
+    "options": [
+      "stdio.h",
+      "stdlib.h",
+      "None",
+      "string.h"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Structures are a language feature and require no special header.",
+    "difficulty": "Easy",
+    "topic": "Basics"
+  },
+  {
+    "id": 10,
+    "question": "Which statement is true about structures?",
+    "options": [
+      "All members must be the same type",
+      "Structures group related data into one unit",
+      "Structures cannot be passed to functions",
+      "Structures are dynamically allocated by default"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Structures organize related information into a single user-defined type.",
+    "difficulty": "Easy",
+    "topic": "Structures"
+  }
+]

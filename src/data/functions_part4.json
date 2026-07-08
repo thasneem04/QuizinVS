@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "What is the purpose of a static local variable in a function?",
+    "options": [
+      "It is recreated on every call",
+      "It retains its value between function calls",
+      "It becomes a global variable",
+      "It is stored on the heap"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A static local variable is initialized only once and retains its value for the lifetime of the program.",
+    "difficulty": "Medium",
+    "topic": "Static Variables"
+  },
+  {
+    "id": 32,
+    "question": "How many times is a static local variable initialized?",
+    "options": [
+      "Every function call",
+      "Once",
+      "Twice",
+      "Depends on recursion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Initialization occurs only the first time control reaches its declaration.",
+    "difficulty": "Easy",
+    "topic": "Static Variables"
+  },
+  {
+    "id": 33,
+    "question": "The lifetime of a local (non-static) variable is:",
+    "options": [
+      "Entire program",
+      "Until the function returns",
+      "Until compilation",
+      "Forever"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Automatic local variables exist only while their block is executing.",
+    "difficulty": "Easy",
+    "topic": "Variable Lifetime"
+  },
+  {
+    "id": 34,
+    "question": "What is a function pointer?",
+    "options": [
+      "A pointer to a variable",
+      "A pointer that stores the address of a function",
+      "A pointer to an array",
+      "A null pointer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Function pointers store function addresses and allow indirect function calls.",
+    "difficulty": "Hard",
+    "topic": "Function Pointers"
+  },
+  {
+    "id": 35,
+    "question": "A callback function is:",
+    "options": [
+      "A function passed to another function to be called later",
+      "A recursive function",
+      "A static function",
+      "A function with no parameters"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Callbacks are commonly implemented using function pointers.",
+    "difficulty": "Hard",
+    "topic": "Callback Functions"
+  },
+  {
+    "id": 36,
+    "question": "What is the main purpose of an inline function (conceptually)?",
+    "options": [
+      "Allocate memory",
+      "Reduce function call overhead for small functions",
+      "Replace recursion",
+      "Create global variables"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Inline functions suggest that the compiler expand the function at the call site when appropriate.",
+    "difficulty": "Medium",
+    "topic": "Inline Functions"
+  },
+  {
+    "id": 37,
+    "question": "What is the output?\nvoid fun(){ static int x=0; x++; printf(\"%d \",x);} int main(){fun();fun();}",
+    "options": [
+      "1 1",
+      "1 2",
+      "2 2",
+      "0 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The static variable retains its value, so x becomes 1 then 2.",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 38,
+    "question": "Which storage duration does a static local variable have?",
+    "options": [
+      "Automatic",
+      "Static",
+      "Dynamic",
+      "Register"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It has static storage duration even though its scope is local to the function.",
+    "difficulty": "Hard",
+    "topic": "Storage Duration"
+  },
+  {
+    "id": 39,
+    "question": "Why are function pointers useful?",
+    "options": [
+      "They increase array size",
+      "They enable flexible function selection at runtime",
+      "They replace variables",
+      "They avoid all recursion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Function pointers support callbacks, dispatch tables, and flexible program design.",
+    "difficulty": "Hard",
+    "topic": "Function Pointers"
+  },
+  {
+    "id": 40,
+    "question": "Which practice improves function design?",
+    "options": [
+      "Keep functions small and focused",
+      "Use many global variables",
+      "Write one huge function",
+      "Avoid return values"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Small, single-purpose functions are easier to understand, test, and maintain.",
+    "difficulty": "Easy",
+    "topic": "Best Practices"
+  }
+]

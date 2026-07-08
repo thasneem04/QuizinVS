@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "Which loop is commonly used to copy one array into another?",
+    "options": [
+      "switch",
+      "for",
+      "goto",
+      "do-while only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A for loop copies each element from the source array to the destination array.",
+    "difficulty": "Easy",
+    "topic": "Array Copy"
+  },
+  {
+    "id": 32,
+    "question": "What is the time complexity of reversing an array using two pointers?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n\u00b2)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Each element is swapped at most once, resulting in O(n) time complexity.",
+    "difficulty": "Medium",
+    "topic": "Array Reversal"
+  },
+  {
+    "id": 33,
+    "question": "Which algorithm repeatedly swaps adjacent elements until the array is sorted?",
+    "options": [
+      "Selection Sort",
+      "Bubble Sort",
+      "Binary Search",
+      "Linear Search"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bubble Sort compares adjacent elements and swaps them if they are in the wrong order.",
+    "difficulty": "Easy",
+    "topic": "Sorting"
+  },
+  {
+    "id": 34,
+    "question": "What is the output?\nint arr[]={1,2,3};\nint temp=arr[0];\narr[0]=arr[2];\narr[2]=temp;\nprintf(\"%d %d %d\",arr[0],arr[1],arr[2]);",
+    "options": [
+      "1 2 3",
+      "3 2 1",
+      "2 1 3",
+      "3 1 2"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The first and last elements are swapped, producing 3 2 1.",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 35,
+    "question": "What is the purpose of rotating an array?",
+    "options": [
+      "Delete elements",
+      "Shift elements left or right by a given number of positions",
+      "Sort the array",
+      "Find duplicates"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Array rotation shifts elements while preserving their relative order.",
+    "difficulty": "Medium",
+    "topic": "Array Rotation"
+  },
+  {
+    "id": 36,
+    "question": "Which technique is commonly used to count the frequency of elements in an array?",
+    "options": [
+      "Nested loops or a frequency array/map",
+      "Binary Search",
+      "Recursion only",
+      "Pointer arithmetic only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Frequencies can be counted using nested loops or an auxiliary frequency structure.",
+    "difficulty": "Medium",
+    "topic": "Frequency Count"
+  },
+  {
+    "id": 37,
+    "question": "Which algorithm selects the smallest element in each pass and places it in its correct position?",
+    "options": [
+      "Bubble Sort",
+      "Insertion Sort",
+      "Selection Sort",
+      "Merge Sort"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Selection Sort repeatedly finds the minimum element and places it at the beginning of the unsorted portion.",
+    "difficulty": "Medium",
+    "topic": "Sorting"
+  },
+  {
+    "id": 38,
+    "question": "What is the worst-case time complexity of Bubble Sort?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n\u00b2)",
+      "O(n log n)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bubble Sort performs nested comparisons, giving O(n\u00b2) in the worst case.",
+    "difficulty": "Medium",
+    "topic": "Time Complexity"
+  },
+  {
+    "id": 39,
+    "question": "Finding duplicate elements in an unsorted array commonly requires:",
+    "options": [
+      "Comparing elements",
+      "Only recursion",
+      "Only pointers",
+      "Header files"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Duplicates are typically found by comparing elements or using a hash/frequency structure.",
+    "difficulty": "Medium",
+    "topic": "Duplicate Elements"
+  },
+  {
+    "id": 40,
+    "question": "Which statement about arrays is correct?",
+    "options": [
+      "Arrays automatically resize in C.",
+      "Array elements occupy contiguous memory locations.",
+      "Arrays can store different data types in one declaration.",
+      "Arrays always begin at index 1."
+    ],
+    "correctAnswer": 1,
+    "explanation": "C arrays store elements of the same type in contiguous memory locations.",
+    "difficulty": "Easy",
+    "topic": "Array Concepts"
+  }
+]

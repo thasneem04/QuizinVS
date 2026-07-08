@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "In C, arguments are passed to functions by default using:",
+    "options": [
+      "Call by Reference",
+      "Call by Value",
+      "Call by Name",
+      "Call by Address"
+    ],
+    "correctAnswer": 1,
+    "explanation": "C passes arguments by value, meaning a copy of the value is passed.",
+    "difficulty": "Easy",
+    "topic": "Call by Value"
+  },
+  {
+    "id": 12,
+    "question": "In call by value, changes made to parameters inside the function:",
+    "options": [
+      "Modify the original variables",
+      "Do not affect the original variables",
+      "Cause compilation errors",
+      "Are stored globally"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Only copies are modified, so the caller's variables remain unchanged.",
+    "difficulty": "Easy",
+    "topic": "Call by Value"
+  },
+  {
+    "id": 13,
+    "question": "How is call by reference simulated in C?",
+    "options": [
+      "Using arrays",
+      "Using pointers",
+      "Using recursion",
+      "Using macros"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pointers allow a function to access and modify the caller's variables.",
+    "difficulty": "Medium",
+    "topic": "Call by Reference"
+  },
+  {
+    "id": 14,
+    "question": "Which function can swap two variables successfully?",
+    "options": [
+      "swap(int a,int b)",
+      "swap(int *a,int *b)",
+      "swap(float a,float b)",
+      "None"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Passing addresses using pointers allows swapping the original variables.",
+    "difficulty": "Medium",
+    "topic": "Pointers"
+  },
+  {
+    "id": 15,
+    "question": "A variable declared inside a function is called:",
+    "options": [
+      "Global variable",
+      "External variable",
+      "Local variable",
+      "Static variable"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Local variables exist only within the function in which they are declared.",
+    "difficulty": "Easy",
+    "topic": "Local Variables"
+  },
+  {
+    "id": 16,
+    "question": "A global variable is declared:",
+    "options": [
+      "Inside a loop",
+      "Inside main()",
+      "Outside all functions",
+      "Inside a structure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Global variables are declared outside every function and have file scope.",
+    "difficulty": "Easy",
+    "topic": "Global Variables"
+  },
+  {
+    "id": 17,
+    "question": "What is the scope of a local variable?",
+    "options": [
+      "Entire program",
+      "Only within its function or block",
+      "All source files",
+      "Header files"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A local variable can only be accessed within the block where it is declared.",
+    "difficulty": "Medium",
+    "topic": "Scope"
+  },
+  {
+    "id": 18,
+    "question": "What is the output?\nvoid fun(int x){x=20;}\nint a=10; fun(a); printf(\"%d\",a);",
+    "options": [
+      "10",
+      "20",
+      "Compilation Error",
+      "Garbage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Call by value passes a copy, so a remains 10.",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 19,
+    "question": "Which variable remains accessible to all functions in the same source file after declaration?",
+    "options": [
+      "Local variable",
+      "Loop variable",
+      "Global variable",
+      "Parameter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Global variables can be accessed by all functions declared after them (or via extern).",
+    "difficulty": "Easy",
+    "topic": "Global Variables"
+  },
+  {
+    "id": 20,
+    "question": "Which approach should generally be preferred for better modularity?",
+    "options": [
+      "Use global variables everywhere",
+      "Pass required data through function parameters",
+      "Avoid functions",
+      "Use goto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Passing parameters reduces coupling and makes functions easier to test and reuse.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  }
+]

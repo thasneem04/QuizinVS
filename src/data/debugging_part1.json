@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "Which type of error is detected by the compiler before the program runs?",
+    "options": [
+      "Runtime error",
+      "Logical error",
+      "Syntax error",
+      "Memory leak"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Syntax errors violate C language rules and are detected during compilation.",
+    "difficulty": "Easy",
+    "topic": "Syntax Errors"
+  },
+  {
+    "id": 2,
+    "question": "A program compiles successfully but produces the wrong output. This is usually a:",
+    "options": [
+      "Syntax error",
+      "Logical error",
+      "Linker error",
+      "Compilation error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Logical errors occur when the algorithm is incorrect even though the program compiles.",
+    "difficulty": "Easy",
+    "topic": "Logical Errors"
+  },
+  {
+    "id": 3,
+    "question": "Which error occurs while the program is executing?",
+    "options": [
+      "Syntax error",
+      "Runtime error",
+      "Preprocessor error",
+      "Lexical error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Runtime errors occur during execution, such as divide-by-zero or invalid memory access.",
+    "difficulty": "Easy",
+    "topic": "Runtime Errors"
+  },
+  {
+    "id": 4,
+    "question": "Why should compiler warnings never be ignored?",
+    "options": [
+      "They only affect formatting",
+      "They often indicate potential bugs",
+      "They increase program speed",
+      "They are always false"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Warnings often reveal issues like uninitialized variables and unsafe code.",
+    "difficulty": "Medium",
+    "topic": "Compiler Warnings"
+  },
+  {
+    "id": 5,
+    "question": "What is the primary purpose of a debugger?",
+    "options": [
+      "Compile code",
+      "Inspect execution step by step",
+      "Optimize hardware",
+      "Manage memory"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A debugger lets you inspect variables and execution flow to find bugs.",
+    "difficulty": "Easy",
+    "topic": "Debugger"
+  },
+  {
+    "id": 6,
+    "question": "What is a breakpoint?",
+    "options": [
+      "Syntax error",
+      "Location where execution pauses",
+      "Optimization flag",
+      "Memory allocation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A breakpoint pauses program execution for inspection.",
+    "difficulty": "Easy",
+    "topic": "Breakpoints"
+  },
+  {
+    "id": 7,
+    "question": "Which debugger action executes the current line without entering a called function?",
+    "options": [
+      "Step Into",
+      "Step Over",
+      "Continue",
+      "Restart"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Step Over executes the current statement and skips entering function calls.",
+    "difficulty": "Medium",
+    "topic": "Debugger"
+  },
+  {
+    "id": 8,
+    "question": "Which debugger action enters a called function?",
+    "options": [
+      "Step Into",
+      "Step Over",
+      "Continue",
+      "Stop"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Step Into enters the called function for line-by-line debugging.",
+    "difficulty": "Medium",
+    "topic": "Debugger"
+  },
+  {
+    "id": 9,
+    "question": "What is the purpose of a watch window?",
+    "options": [
+      "Monitor variable values",
+      "Increase speed",
+      "Compile code",
+      "Allocate memory"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A watch window displays selected variable values during execution.",
+    "difficulty": "Medium",
+    "topic": "Watch Window"
+  },
+  {
+    "id": 10,
+    "question": "Which technique uses printf() statements to trace program execution?",
+    "options": [
+      "Token pasting",
+      "Print debugging",
+      "Inlining",
+      "Header guards"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Print debugging is a simple technique for understanding program flow.",
+    "difficulty": "Easy",
+    "topic": "Print Debugging"
+  }
+]

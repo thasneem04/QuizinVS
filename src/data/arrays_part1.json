@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What is the index of the first element in a C array?",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "Depends on array size"
+    ],
+    "correctAnswer": 1,
+    "explanation": "C arrays use zero-based indexing, so the first element is at index 0.",
+    "difficulty": "Easy",
+    "topic": "Array Basics"
+  },
+  {
+    "id": 2,
+    "question": "Which declaration creates an integer array of size 5?",
+    "options": [
+      "int arr;",
+      "int arr(5);",
+      "int arr[5];",
+      "array int[5];"
+    ],
+    "correctAnswer": 2,
+    "explanation": "int arr[5]; declares an array capable of storing 5 integers.",
+    "difficulty": "Easy",
+    "topic": "Array Declaration"
+  },
+  {
+    "id": 3,
+    "question": "How many elements can be stored in int arr[10]?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "Depends on compiler"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An array declared with size 10 stores exactly 10 elements, indexed from 0 to 9.",
+    "difficulty": "Easy",
+    "topic": "Array Size"
+  },
+  {
+    "id": 4,
+    "question": "What is the output?\nint arr[]={10,20,30};\nprintf(\"%d\", arr[1]);",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "arr[1] refers to the second element, which is 20.",
+    "difficulty": "Easy",
+    "topic": "Array Access"
+  },
+  {
+    "id": 5,
+    "question": "Which loop is commonly used to traverse an array?",
+    "options": [
+      "if",
+      "switch",
+      "for",
+      "goto"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A for loop is commonly used because array indices are sequential.",
+    "difficulty": "Easy",
+    "topic": "Array Traversal"
+  },
+  {
+    "id": 6,
+    "question": "What is the last valid index of int arr[8]?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "For an array of size n, the last valid index is n-1.",
+    "difficulty": "Easy",
+    "topic": "Array Indexing"
+  },
+  {
+    "id": 7,
+    "question": "Accessing arr[10] in an array of size 10 results in:",
+    "options": [
+      "Compilation Error",
+      "Undefined Behavior",
+      "Always 0",
+      "Runtime Warning"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Valid indices are 0 through 9. Accessing arr[10] is out of bounds and causes undefined behavior.",
+    "difficulty": "Medium",
+    "topic": "Array Bounds"
+  },
+  {
+    "id": 8,
+    "question": "Which statement correctly initializes an array?",
+    "options": [
+      "int arr={1,2,3};",
+      "int arr[3]=(1,2,3);",
+      "int arr[3]={1,2,3};",
+      "array arr[3]={1,2,3};"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Curly braces are used to initialize array elements.",
+    "difficulty": "Easy",
+    "topic": "Array Initialization"
+  },
+  {
+    "id": 9,
+    "question": "What is the output?\nint arr[3]={5,10,15};\nprintf(\"%d\", arr[0]+arr[2]);",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30"
+    ],
+    "correctAnswer": 1,
+    "explanation": "arr[0] is 5 and arr[2] is 15, so the sum is 20.",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 10,
+    "question": "Which statement about arrays in C is correct?",
+    "options": [
+      "Array size can grow automatically",
+      "All elements are stored in contiguous memory",
+      "Arrays store different data types together",
+      "Arrays start indexing from 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Array elements are stored in contiguous memory locations, enabling efficient indexing.",
+    "difficulty": "Medium",
+    "topic": "Array Memory Layout"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "Which approach is most effective when debugging a complex C program?",
+    "options": [
+      "Modify random parts of the code",
+      "Isolate the problem, reproduce it, and test one change at a time",
+      "Rewrite the entire program",
+      "Ignore compiler warnings"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A systematic approach helps identify the actual root cause without introducing new bugs.",
+    "difficulty": "Medium",
+    "topic": "Debugging Strategy"
+  },
+  {
+    "id": 42,
+    "question": "Why is regression testing important after fixing a bug?",
+    "options": [
+      "To reduce compilation time",
+      "To ensure the fix did not introduce new defects",
+      "To increase optimization",
+      "To remove comments"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Regression testing verifies that existing functionality still works after code changes.",
+    "difficulty": "Easy",
+    "topic": "Regression Testing"
+  },
+  {
+    "id": 43,
+    "question": "Which optimization should generally be avoided before measuring performance?",
+    "options": [
+      "Optimizing every part of the code",
+      "Profiling the application",
+      "Measuring execution time",
+      "Identifying bottlenecks"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Premature optimization often wastes time. Measure first, then optimize only the real bottlenecks.",
+    "difficulty": "Medium",
+    "topic": "Optimization"
+  },
+  {
+    "id": 44,
+    "question": "Which compiler option is commonly used during debugging because it disables optimizations?",
+    "options": [
+      "-O3",
+      "-O2",
+      "-O0",
+      "-Os"
+    ],
+    "correctAnswer": 2,
+    "explanation": "-O0 keeps generated code close to the source, making debugging easier.",
+    "difficulty": "Easy",
+    "topic": "Compiler Options"
+  },
+  {
+    "id": 45,
+    "question": "What is the benefit of writing modular functions?",
+    "options": [
+      "They always execute faster",
+      "They simplify testing, debugging, and maintenance",
+      "They eliminate runtime errors",
+      "They reduce RAM to zero"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Small, focused functions are easier to understand, test, debug, and reuse.",
+    "difficulty": "Easy",
+    "topic": "Code Quality"
+  },
+  {
+    "id": 46,
+    "question": "Which habit improves both debugging and optimization?",
+    "options": [
+      "Ignoring warnings",
+      "Writing readable, well-structured code",
+      "Using global variables everywhere",
+      "Removing error handling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Readable code makes it easier to locate bugs and identify optimization opportunities.",
+    "difficulty": "Easy",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 47,
+    "question": "Which tool is commonly used on Linux to profile C programs?",
+    "options": [
+      "gprof",
+      "Photoshop",
+      "Excel",
+      "Git"
+    ],
+    "correctAnswer": 0,
+    "explanation": "gprof is a traditional profiling tool used to analyze where a C program spends its execution time.",
+    "difficulty": "Hard",
+    "topic": "Profiling Tools"
+  },
+  {
+    "id": 48,
+    "question": "Which statement best describes premature optimization?",
+    "options": [
+      "Optimizing code before identifying performance problems",
+      "Using compiler optimizations",
+      "Writing modular code",
+      "Fixing syntax errors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Optimizing without measurements can waste effort and make code harder to maintain.",
+    "difficulty": "Hard",
+    "topic": "Optimization Strategy"
+  },
+  {
+    "id": 49,
+    "question": "What is the most reliable way to verify an optimization?",
+    "options": [
+      "Assume it is faster",
+      "Measure performance before and after the change",
+      "Remove comments",
+      "Increase variable names"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Performance improvements should always be confirmed using measurements or benchmarks.",
+    "difficulty": "Medium",
+    "topic": "Performance Measurement"
+  },
+  {
+    "id": 50,
+    "question": "Which statement summarizes good debugging and optimization practices?",
+    "options": [
+      "Ignore warnings and optimize everything",
+      "Write correct code first, measure performance, then optimize only where necessary",
+      "Always use -O3 in every situation",
+      "Never use a debugger"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correctness comes first. Measure performance, identify bottlenecks, and optimize only where it provides meaningful benefits.",
+    "difficulty": "Hard",
+    "topic": "Interview Best Practices"
+  }
+]

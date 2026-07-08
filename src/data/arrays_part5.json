@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "Which technique is commonly used to answer multiple range sum queries efficiently?",
+    "options": [
+      "Linear Search",
+      "Prefix Sum",
+      "Bubble Sort",
+      "Recursion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A prefix sum array allows range sums to be computed in O(1) after O(n) preprocessing.",
+    "difficulty": "Hard",
+    "topic": "Prefix Sum"
+  },
+  {
+    "id": 42,
+    "question": "Kadane's Algorithm is primarily used to:",
+    "options": [
+      "Sort an array",
+      "Find the maximum subarray sum",
+      "Reverse an array",
+      "Rotate an array"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kadane's Algorithm finds the maximum sum of a contiguous subarray in O(n).",
+    "difficulty": "Hard",
+    "topic": "Kadane's Algorithm"
+  },
+  {
+    "id": 43,
+    "question": "The Sliding Window technique is most useful when:",
+    "options": [
+      "Working with contiguous subarrays",
+      "Sorting arrays",
+      "Searching linked lists",
+      "Allocating memory"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sliding Window efficiently processes contiguous segments without recomputing everything.",
+    "difficulty": "Hard",
+    "topic": "Sliding Window"
+  },
+  {
+    "id": 44,
+    "question": "What is the time complexity of Kadane's Algorithm?",
+    "options": [
+      "O(n\u00b2)",
+      "O(log n)",
+      "O(n)",
+      "O(1)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kadane's Algorithm scans the array once, giving O(n) complexity.",
+    "difficulty": "Medium",
+    "topic": "Time Complexity"
+  },
+  {
+    "id": 45,
+    "question": "Which data structure stores elements in contiguous memory?",
+    "options": [
+      "Linked List",
+      "Array",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Arrays store elements consecutively, allowing constant-time indexed access.",
+    "difficulty": "Easy",
+    "topic": "Array Concepts"
+  },
+  {
+    "id": 46,
+    "question": "What is the average time complexity for accessing arr[i]?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Array indexing uses direct address calculation, so access is constant time.",
+    "difficulty": "Easy",
+    "topic": "Array Access"
+  },
+  {
+    "id": 47,
+    "question": "Which statement about arrays is TRUE?",
+    "options": [
+      "Arrays can store mixed data types",
+      "Array size is fixed after declaration in standard C",
+      "Arrays automatically expand",
+      "Array indices start at 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Standard C arrays have a fixed size once declared.",
+    "difficulty": "Medium",
+    "topic": "Array Basics"
+  },
+  {
+    "id": 48,
+    "question": "Which algorithmic idea helps avoid recalculating overlapping range sums?",
+    "options": [
+      "Prefix Sum",
+      "Bubble Sort",
+      "Selection Sort",
+      "Linear Search"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Prefix sums reuse previously computed cumulative sums.",
+    "difficulty": "Hard",
+    "topic": "Prefix Sum"
+  },
+  {
+    "id": 49,
+    "question": "What is the output?\nint arr[]={1,2,3,4};\nprintf(\"%d\", arr[3]-arr[1]);",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "arr[3] is 4 and arr[1] is 2, so the result is 2.",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 50,
+    "question": "Which practice generally improves array-processing performance?",
+    "options": [
+      "Repeatedly scanning the same array unnecessarily",
+      "Choosing algorithms with lower time complexity and minimizing extra traversals",
+      "Using goto extensively",
+      "Ignoring array bounds"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Efficient algorithms and fewer passes over the array improve performance while maintaining correctness.",
+    "difficulty": "Hard",
+    "topic": "Interview Best Practices"
+  }
+]

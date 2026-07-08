@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What is the purpose of the C preprocessor?",
+    "options": [
+      "Executes the program",
+      "Processes directives before compilation",
+      "Allocates memory",
+      "Links object files"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The preprocessor handles directives like #include and #define before the compiler translates the code.",
+    "difficulty": "Easy",
+    "topic": "Preprocessor"
+  },
+  {
+    "id": 2,
+    "question": "Which symbol begins a preprocessor directive?",
+    "options": [
+      "@",
+      "#",
+      "$",
+      "&"
+    ],
+    "correctAnswer": 1,
+    "explanation": "All standard preprocessor directives start with the # symbol.",
+    "difficulty": "Easy",
+    "topic": "Preprocessor"
+  },
+  {
+    "id": 3,
+    "question": "Which directive is used to include a header file?",
+    "options": [
+      "#define",
+      "#include",
+      "#ifdef",
+      "#pragma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "#include inserts the contents of a header file before compilation.",
+    "difficulty": "Easy",
+    "topic": "#include"
+  },
+  {
+    "id": 4,
+    "question": "Which directive is used to define a macro?",
+    "options": [
+      "#define",
+      "#undef",
+      "#if",
+      "#line"
+    ],
+    "correctAnswer": 0,
+    "explanation": "#define creates object-like or function-like macros.",
+    "difficulty": "Easy",
+    "topic": "#define"
+  },
+  {
+    "id": 5,
+    "question": "What is an object-like macro?",
+    "options": [
+      "A macro with parameters",
+      "A macro that replaces a name with a value",
+      "A function",
+      "A pointer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Example: #define PI 3.14159 replaces PI with its value during preprocessing.",
+    "difficulty": "Easy",
+    "topic": "Macros"
+  },
+  {
+    "id": 6,
+    "question": "Which is a function-like macro?",
+    "options": [
+      "#define MAX(a,b) ((a)>(b)?(a):(b))",
+      "#define SIZE 100",
+      "int max(int,int);",
+      "malloc()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Function-like macros accept arguments and expand inline.",
+    "difficulty": "Medium",
+    "topic": "Function-like Macros"
+  },
+  {
+    "id": 7,
+    "question": "Which directive removes a previously defined macro?",
+    "options": [
+      "#remove",
+      "#undef",
+      "#delete",
+      "#endif"
+    ],
+    "correctAnswer": 1,
+    "explanation": "#undef cancels a previous macro definition.",
+    "difficulty": "Medium",
+    "topic": "#undef"
+  },
+  {
+    "id": 8,
+    "question": "Which directive checks whether a macro is defined?",
+    "options": [
+      "#ifdef",
+      "#include",
+      "#pragma",
+      "#error"
+    ],
+    "correctAnswer": 0,
+    "explanation": "#ifdef compiles code only if the specified macro exists.",
+    "difficulty": "Medium",
+    "topic": "Conditional Compilation"
+  },
+  {
+    "id": 9,
+    "question": "Why are include guards used in header files?",
+    "options": [
+      "To increase execution speed",
+      "To prevent multiple inclusion of the same header",
+      "To allocate memory",
+      "To optimize loops"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Include guards prevent duplicate declarations and compilation errors.",
+    "difficulty": "Medium",
+    "topic": "Include Guards"
+  },
+  {
+    "id": 10,
+    "question": "Which predefined macro expands to the current source file name?",
+    "options": [
+      "__TIME__",
+      "__FILE__",
+      "__DATE__",
+      "__LINE__"
+    ],
+    "correctAnswer": 1,
+    "explanation": "__FILE__ expands to the current source file name during preprocessing.",
+    "difficulty": "Medium",
+    "topic": "Predefined Macros"
+  }
+]

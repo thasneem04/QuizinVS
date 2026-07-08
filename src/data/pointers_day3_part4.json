@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "Which function allocates a single block of uninitialized memory?",
+    "options": [
+      "calloc()",
+      "malloc()",
+      "realloc()",
+      "free()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "malloc() allocates the requested number of bytes but does not initialize them.",
+    "difficulty": "Easy",
+    "topic": "malloc"
+  },
+  {
+    "id": 32,
+    "question": "Which function allocates memory and initializes all bytes to zero?",
+    "options": [
+      "malloc()",
+      "free()",
+      "calloc()",
+      "realloc()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "calloc() allocates memory for multiple elements and initializes every byte to zero.",
+    "difficulty": "Easy",
+    "topic": "calloc"
+  },
+  {
+    "id": 33,
+    "question": "Which function changes the size of an already allocated memory block?",
+    "options": [
+      "malloc()",
+      "realloc()",
+      "calloc()",
+      "free()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "realloc() resizes an existing dynamically allocated memory block.",
+    "difficulty": "Easy",
+    "topic": "realloc"
+  },
+  {
+    "id": 34,
+    "question": "Which function releases dynamically allocated memory?",
+    "options": [
+      "delete()",
+      "remove()",
+      "free()",
+      "release()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Memory allocated using malloc(), calloc(), or realloc() should be released using free().",
+    "difficulty": "Easy",
+    "topic": "free"
+  },
+  {
+    "id": 35,
+    "question": "What happens if dynamically allocated memory is never freed?",
+    "options": [
+      "Compilation error",
+      "Memory leak",
+      "Syntax error",
+      "Pointer becomes NULL automatically"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Failing to free allocated memory causes a memory leak, wasting available memory.",
+    "difficulty": "Medium",
+    "topic": "Memory Leak"
+  },
+  {
+    "id": 36,
+    "question": "What is a dangling pointer?",
+    "options": [
+      "A pointer that points to freed memory",
+      "A pointer initialized to NULL",
+      "A pointer to an array",
+      "A pointer to a pointer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A dangling pointer still holds the address of memory that has already been freed or is no longer valid.",
+    "difficulty": "Medium",
+    "topic": "Dangling Pointer"
+  },
+  {
+    "id": 37,
+    "question": "Which statement helps avoid using a dangling pointer after free(p)?",
+    "options": [
+      "p++;",
+      "p = NULL;",
+      "*p = 0;",
+      "&p;"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Assigning NULL after free() prevents accidental access through an invalid pointer.",
+    "difficulty": "Medium",
+    "topic": "Dangling Pointer"
+  },
+  {
+    "id": 38,
+    "question": "What is the output?\nint *p = malloc(sizeof(int));\n*p = 25;\nprintf(\"%d\", *p);\nfree(p);",
+    "options": [
+      "25",
+      "0",
+      "Garbage value",
+      "Compilation Error"
+    ],
+    "correctAnswer": 0,
+    "explanation": "malloc() allocates memory, *p stores 25, and dereferencing prints 25 before the memory is freed.",
+    "difficulty": "Medium",
+    "topic": "Dynamic Memory Allocation"
+  },
+  {
+    "id": 39,
+    "question": "What is the safest order after dynamically allocated memory is no longer needed?",
+    "options": [
+      "p = NULL; free(p);",
+      "free(p); p = NULL;",
+      "delete p;",
+      "Nothing is required"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Free the allocated memory first, then set the pointer to NULL to avoid a dangling pointer.",
+    "difficulty": "Hard",
+    "topic": "Memory Management"
+  },
+  {
+    "id": 40,
+    "question": "Which statement about malloc() is correct?",
+    "options": [
+      "It returns an int value.",
+      "It returns a pointer to allocated memory or NULL on failure.",
+      "It always initializes memory to zero.",
+      "It automatically frees memory when the function ends."
+    ],
+    "correctAnswer": 1,
+    "explanation": "malloc() returns a pointer to the allocated block. If allocation fails, it returns NULL.",
+    "difficulty": "Hard",
+    "topic": "malloc"
+  }
+]

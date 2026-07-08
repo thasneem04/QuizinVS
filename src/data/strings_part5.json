@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "What does the expression *(str + 2) access?",
+    "options": [
+      "The string length",
+      "The third character of the string",
+      "The last character",
+      "The null terminator"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pointer arithmetic moves two positions from the beginning, so *(str + 2) accesses the third character.",
+    "difficulty": "Medium",
+    "topic": "String Pointers"
+  },
+  {
+    "id": 42,
+    "question": "What is the time complexity of strlen() for a string of length n?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n\u00b2)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "strlen() scans characters until it finds the null terminator, requiring O(n) time.",
+    "difficulty": "Medium",
+    "topic": "Time Complexity"
+  },
+  {
+    "id": 43,
+    "question": "What is the output?\nchar str[] = \"OpenAI\";\nprintf(\"%c\", *(str + 5));",
+    "options": [
+      "A",
+      "I",
+      "n",
+      "O"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Indices are O(0), p(1), e(2), n(3), A(4), I(5).",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 44,
+    "question": "Which operation is commonly used to remove the newline added by fgets()?",
+    "options": [
+      "strcat()",
+      "Replace '\\n' with '\\0'",
+      "strlen() only",
+      "strcmp()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A common practice is to locate the newline character and replace it with the null terminator.",
+    "difficulty": "Hard",
+    "topic": "fgets()"
+  },
+  {
+    "id": 45,
+    "question": "Which statement about string literals is correct?",
+    "options": [
+      "They should not be modified",
+      "They are always stored on the stack",
+      "They contain no null terminator",
+      "They are integer arrays"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Attempting to modify a string literal results in undefined behavior.",
+    "difficulty": "Hard",
+    "topic": "String Literals"
+  },
+  {
+    "id": 46,
+    "question": "Which function is most suitable for finding the first occurrence of a substring?",
+    "options": [
+      "strchr()",
+      "strstr()",
+      "strcmp()",
+      "strlen()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strstr() searches for a substring within another string.",
+    "difficulty": "Easy",
+    "topic": "strstr()"
+  },
+  {
+    "id": 47,
+    "question": "Which practice improves string-handling performance and reliability?",
+    "options": [
+      "Ignore buffer sizes",
+      "Validate input lengths and avoid unnecessary copies",
+      "Always use gets()",
+      "Modify string literals"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Checking input lengths and minimizing unnecessary copying reduces bugs and improves efficiency.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 48,
+    "question": "Which statement about strcmp() is true?",
+    "options": [
+      "It returns the string length.",
+      "It returns 0 when both strings are equal.",
+      "It concatenates two strings.",
+      "It always returns 1 or -1."
+    ],
+    "correctAnswer": 1,
+    "explanation": "strcmp() returns 0 when both strings are identical.",
+    "difficulty": "Easy",
+    "topic": "strcmp()"
+  },
+  {
+    "id": 49,
+    "question": "Which operation is most efficient for checking whether two strings are exactly equal?",
+    "options": [
+      "strcmp()",
+      "strcat()",
+      "strcpy()",
+      "strlen() only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "strcmp() directly compares two strings character by character.",
+    "difficulty": "Easy",
+    "topic": "String Comparison"
+  },
+  {
+    "id": 50,
+    "question": "Which best summarizes good string programming practices in C?",
+    "options": [
+      "Use safe input functions, allocate space for '\\0', validate lengths, and avoid buffer overflows.",
+      "Always use gets().",
+      "Ignore the null terminator.",
+      "Modify string literals whenever needed."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Safe string handling requires proper buffer management, safe input functions, and awareness of the null terminator.",
+    "difficulty": "Hard",
+    "topic": "Interview Best Practices"
+  }
+]

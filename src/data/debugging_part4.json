@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "What is undefined behavior in C?",
+    "options": [
+      "Behavior defined by the compiler",
+      "Behavior for which the C standard imposes no requirements",
+      "A syntax error",
+      "A linker error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Undefined behavior occurs when a program performs operations that the C standard does not define, such as accessing invalid memory.",
+    "difficulty": "Hard",
+    "topic": "Undefined Behavior"
+  },
+  {
+    "id": 32,
+    "question": "Which of the following can cause undefined behavior?",
+    "options": [
+      "Dereferencing a NULL pointer",
+      "Using printf()",
+      "Declaring an integer",
+      "Including stdio.h"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dereferencing a NULL pointer is undefined behavior and commonly causes a crash.",
+    "difficulty": "Medium",
+    "topic": "Undefined Behavior"
+  },
+  {
+    "id": 33,
+    "question": "What is the most common cause of an infinite loop?",
+    "options": [
+      "A loop condition that never becomes false",
+      "Using printf()",
+      "Including multiple header files",
+      "Calling malloc()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "If the loop condition is never updated to become false, the loop executes indefinitely.",
+    "difficulty": "Easy",
+    "topic": "Infinite Loops"
+  },
+  {
+    "id": 34,
+    "question": "Which debugging technique is most useful for finding the exact iteration where an infinite loop occurs?",
+    "options": [
+      "Print debugging or breakpoints",
+      "Deleting variables",
+      "Removing functions",
+      "Ignoring warnings"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Breakpoints or strategically placed printf() statements help determine where loop execution goes wrong.",
+    "difficulty": "Medium",
+    "topic": "Debugging Loops"
+  },
+  {
+    "id": 35,
+    "question": "Why is code tracing useful during debugging?",
+    "options": [
+      "It automatically fixes bugs",
+      "It helps understand the program's execution flow",
+      "It increases compiler speed",
+      "It replaces testing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tracing lets you follow variable values and control flow to identify where incorrect behavior begins.",
+    "difficulty": "Easy",
+    "topic": "Code Tracing"
+  },
+  {
+    "id": 36,
+    "question": "What is the output?\nint x = 5;\nif (x > 0)\n    printf(\"Positive\");",
+    "options": [
+      "Positive",
+      "0",
+      "Compilation Error",
+      "No Output"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Since x is greater than 0, the condition is true and 'Positive' is printed.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 37,
+    "question": "When debugging, why should you reproduce the bug consistently?",
+    "options": [
+      "To make compilation faster",
+      "To verify that the root cause has been identified and fixed",
+      "To increase memory usage",
+      "To avoid testing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A reproducible bug makes it easier to locate the cause and confirm that the fix actually works.",
+    "difficulty": "Medium",
+    "topic": "Debugging Process"
+  },
+  {
+    "id": 38,
+    "question": "Which practice helps reduce debugging time in large projects?",
+    "options": [
+      "Write modular, well-structured code",
+      "Put all logic in one function",
+      "Ignore compiler warnings",
+      "Avoid comments completely"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Small, modular functions make it easier to isolate and debug problems.",
+    "difficulty": "Medium",
+    "topic": "Code Quality"
+  },
+  {
+    "id": 39,
+    "question": "What should be done after fixing a bug?",
+    "options": [
+      "Skip testing",
+      "Retest the affected functionality and related code",
+      "Delete the source code",
+      "Ignore the fix"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Regression testing helps ensure the fix works and has not introduced new bugs.",
+    "difficulty": "Easy",
+    "topic": "Testing"
+  },
+  {
+    "id": 40,
+    "question": "Which statement reflects a good debugging mindset?",
+    "options": [
+      "Guess the cause and change random code",
+      "Collect evidence, isolate the problem, and verify the fix",
+      "Disable all warnings",
+      "Rewrite the entire program immediately"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Effective debugging is a systematic process of observation, isolation, testing, and verification.",
+    "difficulty": "Medium",
+    "topic": "Debugging Strategy"
+  }
+]

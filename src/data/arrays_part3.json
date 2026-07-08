@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "Which declaration creates a 2D integer array with 3 rows and 4 columns?",
+    "options": [
+      "int arr(3,4);",
+      "int arr[3][4];",
+      "int arr{3}{4};",
+      "array int[3][4];"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A two-dimensional array is declared using two sets of square brackets: int arr[3][4];",
+    "difficulty": "Easy",
+    "topic": "2D Arrays"
+  },
+  {
+    "id": 22,
+    "question": "How many elements can int arr[2][5] store?",
+    "options": [
+      "2",
+      "5",
+      "7",
+      "10"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A 2 \u00d7 5 array stores 2 \u00d7 5 = 10 elements.",
+    "difficulty": "Easy",
+    "topic": "2D Arrays"
+  },
+  {
+    "id": 23,
+    "question": "Which loop structure is commonly used to traverse every element of a 2D array?",
+    "options": [
+      "Single for loop",
+      "Nested for loops",
+      "while loop only",
+      "switch statement"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A nested loop is used because both rows and columns must be traversed.",
+    "difficulty": "Easy",
+    "topic": "Matrix Traversal"
+  },
+  {
+    "id": 24,
+    "question": "What is the value of arr[1][0]?\n\nint arr[2][2] = {{1,2},{3,4}};",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The second row is {3,4}. The first element in that row is arr[1][0] = 3.",
+    "difficulty": "Easy",
+    "topic": "2D Array Access"
+  },
+  {
+    "id": 25,
+    "question": "How are 2D arrays stored in C?",
+    "options": [
+      "Column-major order",
+      "Random order",
+      "Row-major order",
+      "Diagonal order"
+    ],
+    "correctAnswer": 2,
+    "explanation": "C stores multidimensional arrays in row-major order, where each row is stored contiguously.",
+    "difficulty": "Medium",
+    "topic": "Memory Layout"
+  },
+  {
+    "id": 26,
+    "question": "What is the output?\n\nint arr[2][2]={{1,2},{3,4}};\nprintf(\"%d\", arr[0][1]);",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "arr[0][1] refers to the first row, second column, whose value is 2.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 27,
+    "question": "When passing a 2D array to a function, what must usually be specified?",
+    "options": [
+      "Only the number of rows",
+      "Only the number of columns",
+      "Neither rows nor columns",
+      "The array name only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The compiler must know the column size to calculate element addresses correctly.",
+    "difficulty": "Hard",
+    "topic": "Functions and Arrays"
+  },
+  {
+    "id": 28,
+    "question": "Which function parameter correctly accepts a 2D array with 4 columns?",
+    "options": [
+      "void fun(int arr[][])",
+      "void fun(int arr[4])",
+      "void fun(int arr[][4])",
+      "void fun(int arr)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The column size must be specified when passing a 2D array: int arr[][4].",
+    "difficulty": "Hard",
+    "topic": "Functions and Arrays"
+  },
+  {
+    "id": 29,
+    "question": "Which operation is commonly performed using nested loops on a matrix?",
+    "options": [
+      "Matrix addition",
+      "Finding string length",
+      "Sorting linked lists",
+      "Allocating heap memory"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Matrix operations such as addition, multiplication, and transpose typically use nested loops.",
+    "difficulty": "Medium",
+    "topic": "Matrix Operations"
+  },
+  {
+    "id": 30,
+    "question": "What is the total number of rows in int marks[6][3]?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The first dimension specifies the number of rows, so marks has 6 rows.",
+    "difficulty": "Easy",
+    "topic": "2D Arrays"
+  }
+]

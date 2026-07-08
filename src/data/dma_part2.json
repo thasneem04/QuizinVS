@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "Which function is used to resize an existing dynamically allocated memory block?",
+    "options": [
+      "malloc()",
+      "calloc()",
+      "realloc()",
+      "free()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "realloc() changes the size of an existing memory block while preserving existing data whenever possible.",
+    "difficulty": "Easy",
+    "topic": "realloc"
+  },
+  {
+    "id": 12,
+    "question": "What happens if realloc() cannot allocate the requested memory?",
+    "options": [
+      "The original memory block is automatically freed.",
+      "It returns NULL and the original block remains valid.",
+      "The program terminates.",
+      "Garbage values are returned."
+    ],
+    "correctAnswer": 1,
+    "explanation": "If realloc() fails, it returns NULL while leaving the original memory block unchanged.",
+    "difficulty": "Medium",
+    "topic": "realloc"
+  },
+  {
+    "id": 13,
+    "question": "Which is the safest way to use realloc()?",
+    "options": [
+      "Assign its return value directly to the original pointer.",
+      "Store the return value in a temporary pointer before replacing the original pointer.",
+      "Call free() before realloc().",
+      "Ignore its return value."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Using a temporary pointer prevents losing the original memory block if realloc() fails.",
+    "difficulty": "Hard",
+    "topic": "realloc"
+  },
+  {
+    "id": 14,
+    "question": "Which statement about realloc(ptr, 0) is generally true?",
+    "options": [
+      "It behaves like free(ptr) in many implementations.",
+      "It always returns the same pointer.",
+      "It allocates additional memory.",
+      "It causes a compilation error."
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the C standard, realloc(ptr, 0) has implementation-defined behavior, and many implementations free the memory.",
+    "difficulty": "Hard",
+    "topic": "realloc"
+  },
+  {
+    "id": 15,
+    "question": "Which function is best for allocating an array of 100 integers initialized to zero?",
+    "options": [
+      "malloc()",
+      "calloc()",
+      "realloc()",
+      "free()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "calloc() allocates memory for multiple elements and initializes all bytes to zero.",
+    "difficulty": "Easy",
+    "topic": "calloc"
+  },
+  {
+    "id": 16,
+    "question": "Why is realloc() useful when implementing dynamic arrays?",
+    "options": [
+      "It automatically sorts elements.",
+      "It allows the array to grow or shrink at runtime.",
+      "It prevents memory leaks automatically.",
+      "It initializes all new memory to zero."
+    ],
+    "correctAnswer": 1,
+    "explanation": "realloc() lets programs resize memory as data grows or shrinks.",
+    "difficulty": "Medium",
+    "topic": "Dynamic Arrays"
+  },
+  {
+    "id": 17,
+    "question": "After successfully calling realloc(), what should happen to the old pointer?",
+    "options": [
+      "Continue using both pointers.",
+      "Only use the pointer returned by realloc().",
+      "Call free() twice.",
+      "Set both pointers to NULL."
+    ],
+    "correctAnswer": 1,
+    "explanation": "After successful reallocation, use the returned pointer because the memory location may have changed.",
+    "difficulty": "Medium",
+    "topic": "realloc"
+  },
+  {
+    "id": 18,
+    "question": "Which mistake can cause a memory leak when using realloc()?",
+    "options": [
+      "Using a temporary pointer.",
+      "Ignoring the return value.",
+      "Checking for NULL.",
+      "Using sizeof()."
+    ],
+    "correctAnswer": 1,
+    "explanation": "If realloc() is assigned directly and fails, the original pointer can be lost, causing a memory leak.",
+    "difficulty": "Hard",
+    "topic": "Memory Leak"
+  },
+  {
+    "id": 19,
+    "question": "Which allocation is more portable?",
+    "options": [
+      "malloc(40)",
+      "malloc(10 * sizeof(int))",
+      "malloc(sizeof(10))",
+      "malloc(10)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Using sizeof(int) keeps the code portable across systems with different integer sizes.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 20,
+    "question": "Which best practice helps prevent memory allocation bugs?",
+    "options": [
+      "Never check returned pointers.",
+      "Always verify allocation success before using the memory.",
+      "Call free() immediately after malloc().",
+      "Allocate memory without sizeof()."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Always check whether allocation functions returned NULL before accessing the allocated memory.",
+    "difficulty": "Easy",
+    "topic": "Best Practices"
+  }
+]

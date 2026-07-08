@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "What is a nested structure?",
+    "options": [
+      "A structure inside another structure",
+      "A structure inside a loop",
+      "Two arrays",
+      "A recursive function"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A nested structure uses one structure as a member of another structure.",
+    "difficulty": "Easy",
+    "topic": "Nested Structures"
+  },
+  {
+    "id": 12,
+    "question": "Which declaration creates an array of 5 Student structures?",
+    "options": [
+      "struct Student s[5];",
+      "struct Student[5];",
+      "Student s(5);",
+      "array Student s;"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An array of structures is declared just like an array of any other type.",
+    "difficulty": "Easy",
+    "topic": "Array of Structures"
+  },
+  {
+    "id": 13,
+    "question": "How are structures commonly passed to functions when modification is required?",
+    "options": [
+      "By value",
+      "Using a pointer",
+      "Using macros",
+      "Using goto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Passing a pointer avoids copying and allows the function to modify the original structure.",
+    "difficulty": "Medium",
+    "topic": "Passing Structures"
+  },
+  {
+    "id": 14,
+    "question": "Passing a structure by value means:",
+    "options": [
+      "Only the address is passed",
+      "A copy of the structure is passed",
+      "The structure becomes global",
+      "Members are deleted"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A complete copy of the structure is passed to the function.",
+    "difficulty": "Medium",
+    "topic": "Pass by Value"
+  },
+  {
+    "id": 15,
+    "question": "Can a C function return a structure?",
+    "options": [
+      "Yes",
+      "No",
+      "Only unions",
+      "Only pointers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "C functions are allowed to return entire structure objects.",
+    "difficulty": "Medium",
+    "topic": "Returning Structures"
+  },
+  {
+    "id": 16,
+    "question": "What does typedef primarily do with structures?",
+    "options": [
+      "Allocates memory",
+      "Creates an alias for a type",
+      "Deletes a structure",
+      "Creates a union"
+    ],
+    "correctAnswer": 1,
+    "explanation": "typedef creates a convenient alias so 'struct' need not be written repeatedly.",
+    "difficulty": "Easy",
+    "topic": "typedef"
+  },
+  {
+    "id": 17,
+    "question": "Which declaration uses typedef correctly?",
+    "options": [
+      "typedef struct Student Student;",
+      "typedef Student struct;",
+      "struct typedef Student;",
+      "typedef int struct;"
+    ],
+    "correctAnswer": 0,
+    "explanation": "This creates the alias Student for struct Student.",
+    "difficulty": "Medium",
+    "topic": "typedef"
+  },
+  {
+    "id": 18,
+    "question": "What is the output?\nstruct S{int x;};\nstruct S a={5},b;\nb=a;\nprintf(\"%d\",b.x);",
+    "options": [
+      "0",
+      "5",
+      "Compilation Error",
+      "Garbage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Structures of the same type can be assigned directly; all members are copied.",
+    "difficulty": "Medium",
+    "topic": "Structure Copy"
+  },
+  {
+    "id": 19,
+    "question": "Which statement about structure assignment is correct?",
+    "options": [
+      "It copies all members",
+      "It copies only the first member",
+      "It is not allowed",
+      "It copies only pointers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Direct assignment copies every member of the structure.",
+    "difficulty": "Medium",
+    "topic": "Structure Assignment"
+  },
+  {
+    "id": 20,
+    "question": "Why are pointers often preferred when passing large structures?",
+    "options": [
+      "They reduce copying overhead",
+      "They change member names",
+      "They increase structure size",
+      "They avoid functions"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Passing a pointer is more efficient than copying a large structure.",
+    "difficulty": "Hard",
+    "topic": "Performance"
+  }
+]

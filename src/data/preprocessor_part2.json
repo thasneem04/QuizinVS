@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "Which directive compiles code only if a macro is NOT defined?",
+    "options": [
+      "#ifdef",
+      "#ifndef",
+      "#endif",
+      "#undef"
+    ],
+    "correctAnswer": 1,
+    "explanation": "#ifndef checks whether a macro has not been defined. It is commonly used in include guards.",
+    "difficulty": "Easy",
+    "topic": "#ifndef"
+  },
+  {
+    "id": 12,
+    "question": "Which directive begins a conditional compilation block based on an expression?",
+    "options": [
+      "#if",
+      "#define",
+      "#pragma",
+      "#include"
+    ],
+    "correctAnswer": 0,
+    "explanation": "#if evaluates a constant expression during preprocessing.",
+    "difficulty": "Easy",
+    "topic": "#if"
+  },
+  {
+    "id": 13,
+    "question": "Which directive provides an alternative condition after #if?",
+    "options": [
+      "#undef",
+      "#elif",
+      "#line",
+      "#pragma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "#elif works like 'else if' for preprocessor conditions.",
+    "difficulty": "Easy",
+    "topic": "#elif"
+  },
+  {
+    "id": 14,
+    "question": "Which directive marks the default branch in conditional compilation?",
+    "options": [
+      "#default",
+      "#else",
+      "#endif",
+      "#error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "#else is executed when previous #if or #elif conditions are false.",
+    "difficulty": "Easy",
+    "topic": "#else"
+  },
+  {
+    "id": 15,
+    "question": "Which directive ends a conditional compilation block?",
+    "options": [
+      "#stop",
+      "#end",
+      "#endif",
+      "#close"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Every #if, #ifdef, or #ifndef block must end with #endif.",
+    "difficulty": "Easy",
+    "topic": "#endif"
+  },
+  {
+    "id": 16,
+    "question": "Which expression correctly checks whether DEBUG is defined?",
+    "options": [
+      "defined(DEBUG)",
+      "isdefined(DEBUG)",
+      "DEBUG?",
+      "exists(DEBUG)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The defined operator is used inside #if expressions to test whether a macro exists.",
+    "difficulty": "Medium",
+    "topic": "defined()"
+  },
+  {
+    "id": 17,
+    "question": "What is the main advantage of conditional compilation?",
+    "options": [
+      "Reduces RAM usage at runtime",
+      "Includes or excludes code during compilation",
+      "Automatically optimizes loops",
+      "Allocates memory"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Conditional compilation lets you compile different code based on build settings or platforms.",
+    "difficulty": "Medium",
+    "topic": "Conditional Compilation"
+  },
+  {
+    "id": 18,
+    "question": "Which code is commonly used to enable debug-only code?",
+    "options": [
+      "#ifdef DEBUG",
+      "#ifdef malloc",
+      "#ifdef printf",
+      "#ifdef int"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A DEBUG macro is commonly defined in debug builds to include diagnostic code.",
+    "difficulty": "Medium",
+    "topic": "Debug Macros"
+  },
+  {
+    "id": 19,
+    "question": "What is the primary purpose of include guards?",
+    "options": [
+      "Increase execution speed",
+      "Prevent multiple inclusion of the same header file",
+      "Reduce file size",
+      "Allocate memory"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Include guards prevent duplicate declarations and redefinition errors.",
+    "difficulty": "Medium",
+    "topic": "Include Guards"
+  },
+  {
+    "id": 20,
+    "question": "Which include guard pattern is correct?",
+    "options": [
+      "#ifndef HEADER_H\n#define HEADER_H\n...\n#endif",
+      "#define HEADER_H\n#ifndef HEADER_H\n...\n#endif",
+      "#ifdef HEADER_H\n#define HEADER_H",
+      "#include HEADER_H"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A header guard first checks whether the macro is undefined, defines it, includes the file contents, and ends with #endif.",
+    "difficulty": "Hard",
+    "topic": "Include Guards"
+  }
+]

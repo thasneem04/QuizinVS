@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "What is a buffer overflow?",
+    "options": [
+      "Allocating too much heap memory",
+      "Writing beyond the allocated memory boundary",
+      "Freeing memory twice",
+      "Initializing memory to zero"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A buffer overflow occurs when a program writes past the end of an allocated buffer, leading to undefined behavior and possible security vulnerabilities.",
+    "difficulty": "Medium",
+    "topic": "Buffer Overflow"
+  },
+  {
+    "id": 32,
+    "question": "Which function is safer for copying strings when buffer size is known?",
+    "options": [
+      "gets()",
+      "strcpy()",
+      "strncpy()",
+      "scanf(\"%s\")"
+    ],
+    "correctAnswer": 2,
+    "explanation": "strncpy() limits the number of copied characters, helping reduce the risk of buffer overflow.",
+    "difficulty": "Medium",
+    "topic": "Safe Memory Handling"
+  },
+  {
+    "id": 33,
+    "question": "Accessing memory outside an allocated array results in:",
+    "options": [
+      "Guaranteed compilation error",
+      "Undefined behavior",
+      "Automatic memory expansion",
+      "NULL pointer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Out-of-bounds memory access is undefined behavior and may crash the program or corrupt data.",
+    "difficulty": "Hard",
+    "topic": "Invalid Memory Access"
+  },
+  {
+    "id": 34,
+    "question": "What is memory corruption?",
+    "options": [
+      "Running out of RAM",
+      "Unexpected modification of valid memory contents",
+      "Using too many variables",
+      "Calling free() once"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Memory corruption occurs when a program unintentionally overwrites memory, often due to invalid pointer operations.",
+    "difficulty": "Hard",
+    "topic": "Memory Corruption"
+  },
+  {
+    "id": 35,
+    "question": "Which practice helps detect memory-related bugs early?",
+    "options": [
+      "Ignore compiler warnings",
+      "Check pointer validity before dereferencing",
+      "Never free allocated memory",
+      "Always use global variables"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Validating pointers before use helps prevent invalid memory access and crashes.",
+    "difficulty": "Easy",
+    "topic": "Debugging"
+  },
+  {
+    "id": 36,
+    "question": "Which statement is safest before dereferencing a dynamically allocated pointer p?",
+    "options": [
+      "Check if p != NULL",
+      "Call free(p)",
+      "Increment p",
+      "Use sizeof(p)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Always verify that a pointer is not NULL before dereferencing it.",
+    "difficulty": "Easy",
+    "topic": "Pointer Safety"
+  },
+  {
+    "id": 37,
+    "question": "What is the output?\nint *p = NULL;\nif (p == NULL) printf(\"Safe\");",
+    "options": [
+      "Safe",
+      "NULL",
+      "Compilation Error",
+      "Garbage Value"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Since p is NULL, the condition is true and 'Safe' is printed.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 38,
+    "question": "Which situation can lead to a segmentation fault?",
+    "options": [
+      "Dereferencing a NULL pointer",
+      "Declaring an integer",
+      "Using sizeof(int)",
+      "Calling printf()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dereferencing a NULL pointer attempts to access invalid memory and commonly causes a segmentation fault.",
+    "difficulty": "Medium",
+    "topic": "Segmentation Fault"
+  },
+  {
+    "id": 39,
+    "question": "Why should compiler warnings be treated seriously?",
+    "options": [
+      "They are always incorrect",
+      "They often indicate potential bugs and unsafe code",
+      "They slow down compilation",
+      "They only affect formatting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Compiler warnings frequently reveal issues such as invalid pointer usage, uninitialized variables, or unsafe operations.",
+    "difficulty": "Medium",
+    "topic": "Debugging"
+  },
+  {
+    "id": 40,
+    "question": "Which practice improves the reliability of programs using dynamic memory?",
+    "options": [
+      "Ignore allocation failures",
+      "Check allocation results and free memory correctly",
+      "Avoid using NULL",
+      "Free memory multiple times"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Checking allocation success, validating pointers, and freeing memory exactly once helps prevent many runtime errors.",
+    "difficulty": "Medium",
+    "topic": "Memory Management"
+  }
+]

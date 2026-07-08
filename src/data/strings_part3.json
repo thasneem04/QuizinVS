@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "Which technique is commonly used to reverse a string in place?",
+    "options": [
+      "Binary Search",
+      "Two pointers swapping characters",
+      "Bubble Sort",
+      "Recursion only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Using two pointers (one at the beginning and one at the end) allows characters to be swapped until the string is reversed.",
+    "difficulty": "Medium",
+    "topic": "String Reversal"
+  },
+  {
+    "id": 22,
+    "question": "A palindrome string is one that:",
+    "options": [
+      "Contains only uppercase letters",
+      "Reads the same forward and backward",
+      "Contains duplicate characters",
+      "Has even length"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A palindrome remains the same when read from left to right and right to left.",
+    "difficulty": "Easy",
+    "topic": "Palindrome"
+  },
+  {
+    "id": 23,
+    "question": "Two strings are anagrams if they:",
+    "options": [
+      "Have the same length only",
+      "Contain the same characters with the same frequencies",
+      "Start with the same character",
+      "End with the same character"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Anagrams contain exactly the same characters with the same counts, but possibly in a different order.",
+    "difficulty": "Medium",
+    "topic": "Anagram"
+  },
+  {
+    "id": 24,
+    "question": "Which loop is commonly used to count vowels in a string?",
+    "options": [
+      "Nested loop only",
+      "A single traversal through the string",
+      "Binary Search",
+      "switch statement only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Each character is examined once to determine whether it is a vowel.",
+    "difficulty": "Easy",
+    "topic": "String Traversal"
+  },
+  {
+    "id": 25,
+    "question": "What is the output?\nchar str[] = \"level\";\nprintf(\"%c\", str[4]);",
+    "options": [
+      "l",
+      "e",
+      "v",
+      "Compilation Error"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Index 4 contains the last character 'l'.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 26,
+    "question": "Which data structure is commonly used to count the frequency of characters in a string?",
+    "options": [
+      "Frequency array",
+      "Queue only",
+      "Stack only",
+      "Linked List only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A frequency array (often of size 256 for ASCII) is commonly used to count character occurrences.",
+    "difficulty": "Medium",
+    "topic": "Character Frequency"
+  },
+  {
+    "id": 27,
+    "question": "Which operation removes spaces from a string?",
+    "options": [
+      "Copy only non-space characters into the result",
+      "Binary Search",
+      "Reverse the string",
+      "Use strcmp()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A common approach is to traverse the string and copy only characters that are not spaces.",
+    "difficulty": "Medium",
+    "topic": "String Manipulation"
+  },
+  {
+    "id": 28,
+    "question": "What is the time complexity of checking whether a string is a palindrome?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n\u00b2)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Each character is compared at most once from both ends, giving O(n) time complexity.",
+    "difficulty": "Medium",
+    "topic": "Time Complexity"
+  },
+  {
+    "id": 29,
+    "question": "Which technique is commonly used to compare two strings for an anagram?",
+    "options": [
+      "Frequency counting or sorting",
+      "Binary Search",
+      "Matrix multiplication",
+      "Pointer arithmetic only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Frequency counting or sorting both strings are common approaches for anagram checking.",
+    "difficulty": "Hard",
+    "topic": "Anagram"
+  },
+  {
+    "id": 30,
+    "question": "Which statement about string algorithms is correct?",
+    "options": [
+      "Most basic string algorithms require traversing the string",
+      "Strings cannot be traversed",
+      "strlen() modifies the string",
+      "String algorithms always require recursion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Many common string operations, such as counting, searching, and reversing, involve traversing the string.",
+    "difficulty": "Easy",
+    "topic": "String Algorithms"
+  }
+]

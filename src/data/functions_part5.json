@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "What is the time complexity of computing factorial using simple recursion?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n\u00b2)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The function makes one recursive call for each value from n down to 1, so the time complexity is O(n).",
+    "difficulty": "Medium",
+    "topic": "Recursion Complexity"
+  },
+  {
+    "id": 42,
+    "question": "What is the space complexity of a recursive factorial function?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n\u00b2)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Each recursive call adds one stack frame, resulting in O(n) auxiliary space.",
+    "difficulty": "Hard",
+    "topic": "Call Stack"
+  },
+  {
+    "id": 43,
+    "question": "Which situation is most likely to cause a stack overflow?",
+    "options": [
+      "A loop with 10 iterations",
+      "Deep or infinite recursion",
+      "Using printf()",
+      "Declaring one integer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Too many recursive calls exhaust the call stack and may cause a stack overflow.",
+    "difficulty": "Medium",
+    "topic": "Stack Overflow"
+  },
+  {
+    "id": 44,
+    "question": "Which statement about function pointers is correct?",
+    "options": [
+      "They can store only integer addresses",
+      "They store the address of functions and can invoke them indirectly",
+      "They are the same as array pointers",
+      "They cannot be passed as parameters"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Function pointers enable indirect function calls and callbacks.",
+    "difficulty": "Hard",
+    "topic": "Function Pointers"
+  },
+  {
+    "id": 45,
+    "question": "What is the output?\nint add(int a,int b){return a+b;}\nprintf(\"%d\",add(2,3));",
+    "options": [
+      "5",
+      "6",
+      "23",
+      "Compilation Error"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The function returns 2 + 3 = 5.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 46,
+    "question": "Why are recursive solutions often preferred for tree traversal?",
+    "options": [
+      "They always use less memory",
+      "Tree structures have a natural recursive form",
+      "They avoid function calls",
+      "They are always faster"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Each subtree is itself a tree, making recursion a natural fit.",
+    "difficulty": "Medium",
+    "topic": "Recursion Applications"
+  },
+  {
+    "id": 47,
+    "question": "Which is generally the better practice?",
+    "options": [
+      "Write correct code first, then optimize if necessary",
+      "Optimize before testing",
+      "Avoid modular functions",
+      "Use global variables everywhere"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Correctness should come first. Optimize only after identifying real performance bottlenecks.",
+    "difficulty": "Easy",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 48,
+    "question": "What is the main advantage of dividing a program into functions?",
+    "options": [
+      "Increases memory usage",
+      "Improves readability, testing, and code reuse",
+      "Eliminates all bugs",
+      "Removes the need for variables"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Functions encourage modular, maintainable, and reusable code.",
+    "difficulty": "Easy",
+    "topic": "Modularity"
+  },
+  {
+    "id": 49,
+    "question": "Which concept allows different functions to be selected at runtime?",
+    "options": [
+      "Global variables",
+      "Function pointers",
+      "Macros",
+      "Header guards"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Function pointers allow a program to choose which function to execute dynamically.",
+    "difficulty": "Hard",
+    "topic": "Function Pointers"
+  },
+  {
+    "id": 50,
+    "question": "Which best summarizes good function design in C?",
+    "options": [
+      "Keep functions small, use meaningful names, minimize globals, and pass required data through parameters",
+      "Write one large function",
+      "Avoid return values",
+      "Use recursion for every problem"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Well-designed functions are modular, readable, reusable, and easy to test.",
+    "difficulty": "Hard",
+    "topic": "Interview Best Practices"
+  }
+]

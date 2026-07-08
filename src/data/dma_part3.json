@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "What is a memory leak?",
+    "options": [
+      "Using too much stack memory",
+      "Allocated memory that is never released",
+      "Accessing an array out of bounds",
+      "A syntax error in C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A memory leak occurs when dynamically allocated memory is no longer needed but is never freed, causing wasted memory.",
+    "difficulty": "Easy",
+    "topic": "Memory Leak"
+  },
+  {
+    "id": 22,
+    "question": "Which function should be called to prevent memory leaks after using malloc()?",
+    "options": [
+      "delete()",
+      "release()",
+      "free()",
+      "realloc()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "free() releases memory previously allocated by malloc(), calloc(), or realloc().",
+    "difficulty": "Easy",
+    "topic": "free()"
+  },
+  {
+    "id": 23,
+    "question": "What is a dangling pointer?",
+    "options": [
+      "A pointer pointing to freed memory",
+      "A pointer initialized to NULL",
+      "A pointer to a constant",
+      "A pointer to a function"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A dangling pointer still contains the address of memory that has already been released.",
+    "difficulty": "Medium",
+    "topic": "Dangling Pointer"
+  },
+  {
+    "id": 24,
+    "question": "Which statement helps avoid accidental use of a dangling pointer?",
+    "options": [
+      "Increment the pointer",
+      "Set the pointer to NULL after free()",
+      "Call malloc() twice",
+      "Use sizeof()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Assigning NULL after free() makes accidental dereferencing easier to detect.",
+    "difficulty": "Medium",
+    "topic": "Dangling Pointer"
+  },
+  {
+    "id": 25,
+    "question": "What is a wild pointer?",
+    "options": [
+      "A pointer initialized to NULL",
+      "An uninitialized pointer containing a random address",
+      "A pointer returned by malloc()",
+      "A pointer to a function"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A wild pointer has never been initialized and may point to an unpredictable memory location.",
+    "difficulty": "Medium",
+    "topic": "Wild Pointer"
+  },
+  {
+    "id": 26,
+    "question": "What is meant by 'double free'?",
+    "options": [
+      "Calling free() on the same memory block more than once",
+      "Allocating memory twice",
+      "Using calloc()",
+      "Freeing two different pointers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Calling free() twice on the same pointer results in undefined behavior and can crash the program.",
+    "difficulty": "Hard",
+    "topic": "Double Free"
+  },
+  {
+    "id": 27,
+    "question": "What is a use-after-free error?",
+    "options": [
+      "Using a pointer after its memory has been freed",
+      "Calling malloc() twice",
+      "Allocating too much memory",
+      "Using stack memory"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Accessing memory through a pointer after free() causes undefined behavior.",
+    "difficulty": "Hard",
+    "topic": "Use-After-Free"
+  },
+  {
+    "id": 28,
+    "question": "Which practice helps avoid wild pointers?",
+    "options": [
+      "Initialize pointers before use",
+      "Call free() repeatedly",
+      "Ignore compiler warnings",
+      "Allocate memory without checking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Always initialize pointers to NULL or a valid address before using them.",
+    "difficulty": "Easy",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 29,
+    "question": "Which situation most commonly causes a memory leak?",
+    "options": [
+      "Calling free() after malloc()",
+      "Losing the only pointer to allocated memory",
+      "Using sizeof()",
+      "Initializing a pointer to NULL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "If the only pointer to allocated memory is overwritten or lost, the memory cannot be freed later.",
+    "difficulty": "Medium",
+    "topic": "Memory Leak"
+  },
+  {
+    "id": 30,
+    "question": "Which is considered the safest programming practice?",
+    "options": [
+      "Leave pointers uninitialized",
+      "Free memory when finished and set pointers to NULL",
+      "Call free() multiple times",
+      "Never use malloc()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Free dynamically allocated memory exactly once, then set the pointer to NULL to reduce the chance of dangling-pointer errors.",
+    "difficulty": "Medium",
+    "topic": "Memory Management Best Practices"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "Why is typedef commonly used with structures?",
+    "options": [
+      "To allocate memory automatically",
+      "To create a shorter alias for a structure type",
+      "To increase structure size",
+      "To replace unions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "typedef allows you to use a structure type without repeatedly writing the 'struct' keyword.",
+    "difficulty": "Easy",
+    "topic": "typedef"
+  },
+  {
+    "id": 42,
+    "question": "Which declaration correctly creates an alias for a structure?",
+    "options": [
+      "typedef struct Student Student;",
+      "typedef Student struct;",
+      "struct typedef Student;",
+      "alias struct Student;"
+    ],
+    "correctAnswer": 0,
+    "explanation": "This declaration creates 'Student' as an alias for 'struct Student'.",
+    "difficulty": "Medium",
+    "topic": "typedef"
+  },
+  {
+    "id": 43,
+    "question": "Which is an advantage of using structures instead of parallel arrays?",
+    "options": [
+      "They use no memory",
+      "Related data is grouped together",
+      "They always execute faster",
+      "They eliminate pointers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Structures keep related information together, making programs easier to read and maintain.",
+    "difficulty": "Easy",
+    "topic": "Structures"
+  },
+  {
+    "id": 44,
+    "question": "Which statement about unions is correct?",
+    "options": [
+      "All members have separate memory",
+      "Only one member's value is typically valid at a time",
+      "Unions cannot contain integers",
+      "Unions cannot be passed to functions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Union members share the same memory location, so writing one member affects the others.",
+    "difficulty": "Medium",
+    "topic": "Union"
+  },
+  {
+    "id": 45,
+    "question": "What is the output?\nstruct S { int a; int b; } s = {5, 10};\nprintf(\"%d\", s.b);",
+    "options": [
+      "5",
+      "10",
+      "0",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The member 'b' is initialized with the value 10.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 46,
+    "question": "Which statement is true about passing structures by pointer?",
+    "options": [
+      "It avoids copying the entire structure",
+      "It always increases memory usage",
+      "It is slower than passing by value",
+      "It cannot modify the original structure"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Passing a pointer is more efficient for large structures and allows modification of the original object.",
+    "difficulty": "Medium",
+    "topic": "Structure Pointers"
+  },
+  {
+    "id": 47,
+    "question": "When is a union generally preferred over a structure?",
+    "options": [
+      "When all members must store values simultaneously",
+      "When only one of several possible data representations is needed at a time",
+      "When recursion is required",
+      "When sorting arrays"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Unions save memory when only one member is active at any given time.",
+    "difficulty": "Medium",
+    "topic": "Union Applications"
+  },
+  {
+    "id": 48,
+    "question": "Which feature helps structures represent real-world objects?",
+    "options": [
+      "Grouping related data into a single type",
+      "Automatic memory allocation",
+      "Function overloading",
+      "Garbage collection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Structures combine related fields, making them suitable for representing entities like students or employees.",
+    "difficulty": "Easy",
+    "topic": "Structures"
+  },
+  {
+    "id": 49,
+    "question": "Which practice improves the readability of programs using structures?",
+    "options": [
+      "Use meaningful member names and typedef where appropriate",
+      "Use one-letter member names everywhere",
+      "Avoid comments",
+      "Replace all structures with arrays"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Meaningful names and typedef aliases improve readability and maintainability.",
+    "difficulty": "Easy",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 50,
+    "question": "Which statement best summarizes good use of structures and unions in C?",
+    "options": [
+      "Use structures for related data and unions when shared memory is appropriate",
+      "Always use unions instead of structures",
+      "Never use typedef",
+      "Avoid structure pointers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Structures are ideal for grouping related fields, while unions are useful when multiple representations share the same memory.",
+    "difficulty": "Hard",
+    "topic": "Interview Best Practices"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "What is a function pointer?",
+    "options": [
+      "A pointer that stores the address of a function",
+      "A function that returns a pointer",
+      "A pointer that stores only integers",
+      "A pointer to an array"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A function pointer stores the address of a function and can be used to call that function indirectly.",
+    "difficulty": "Medium",
+    "topic": "Function Pointer"
+  },
+  {
+    "id": 42,
+    "question": "Which declaration is correct for a pointer to a function returning int and taking two int arguments?",
+    "options": [
+      "int *fp(int,int);",
+      "int (*fp)(int,int);",
+      "int fp*(int,int);",
+      "(*int fp)(int,int);"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The parentheses are required: int (*fp)(int, int); declares fp as a pointer to a function.",
+    "difficulty": "Hard",
+    "topic": "Function Pointer"
+  },
+  {
+    "id": 43,
+    "question": "What does 'const int *p' mean?",
+    "options": [
+      "The pointer cannot change",
+      "The integer value cannot be modified through the pointer",
+      "Both pointer and value are constant",
+      "The pointer is NULL"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A pointer to const means the data cannot be modified through the pointer, but the pointer itself can point elsewhere.",
+    "difficulty": "Hard",
+    "topic": "Pointer to const"
+  },
+  {
+    "id": 44,
+    "question": "What does 'int *const p = &a;' mean?",
+    "options": [
+      "The pointer is constant but the value can be modified",
+      "The value is constant",
+      "Both pointer and value are constant",
+      "The pointer always stores NULL"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A const pointer cannot point to another address after initialization, but the value it points to may be changed.",
+    "difficulty": "Hard",
+    "topic": "const Pointer"
+  },
+  {
+    "id": 45,
+    "question": "What does 'const int *const p = &a;' mean?",
+    "options": [
+      "Only the pointer is constant",
+      "Only the value is constant",
+      "Both the pointer and the value are constant",
+      "It is an invalid declaration"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Neither the pointer can be changed nor the value modified through the pointer.",
+    "difficulty": "Hard",
+    "topic": "const Pointer"
+  },
+  {
+    "id": 46,
+    "question": "Which statement about void pointers is correct?",
+    "options": [
+      "They can be dereferenced directly",
+      "They must be typecast before dereferencing",
+      "They can only store integer addresses",
+      "They are deprecated in C"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A void pointer is a generic pointer. It must be cast to the correct pointer type before dereferencing.",
+    "difficulty": "Medium",
+    "topic": "Void Pointer"
+  },
+  {
+    "id": 47,
+    "question": "Which operation is NOT allowed on a void pointer in standard C?",
+    "options": [
+      "Assigning an address",
+      "Comparing with NULL",
+      "Dereferencing without casting",
+      "Passing it to a function"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Since a void pointer has no associated data type, it cannot be dereferenced until cast to an appropriate pointer type.",
+    "difficulty": "Hard",
+    "topic": "Void Pointer"
+  },
+  {
+    "id": 48,
+    "question": "What is the best practice after calling free(p)?",
+    "options": [
+      "Use *p immediately",
+      "Assign p = NULL",
+      "Increment the pointer",
+      "Call malloc() twice"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Setting the pointer to NULL after freeing memory helps avoid accidental use of a dangling pointer.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 49,
+    "question": "Why are pointers widely used in product-based company interviews?",
+    "options": [
+      "They are rarely used in real programs",
+      "They are fundamental for memory management, arrays, data structures, and system programming",
+      "They only reduce typing",
+      "They replace loops"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pointers are essential for implementing linked lists, trees, graphs, dynamic memory allocation, and many low-level programming tasks.",
+    "difficulty": "Medium",
+    "topic": "Interview Concepts"
+  },
+  {
+    "id": 50,
+    "question": "Which statement is generally considered the safest programming practice?",
+    "options": [
+      "Dereference every pointer immediately",
+      "Leave pointers uninitialized",
+      "Initialize pointers, validate them before use, and free dynamic memory when finished",
+      "Never use pointers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Initializing pointers, checking for NULL, and properly freeing allocated memory prevents undefined behavior, crashes, and memory leaks.",
+    "difficulty": "Hard",
+    "topic": "Pointer Best Practices"
+  }
+]

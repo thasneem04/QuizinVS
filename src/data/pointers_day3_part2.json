@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "If an integer pointer p points to an int variable, what does p + 1 represent?",
+    "options": [
+      "Next byte in memory",
+      "Previous integer",
+      "Address of the next integer",
+      "Value becomes 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pointer arithmetic advances by the size of the pointed type. For int*, p+1 points to the next int.",
+    "difficulty": "Medium",
+    "topic": "Pointer Arithmetic"
+  },
+  {
+    "id": 12,
+    "question": "Assume sizeof(int)=4. If p stores address 1000, what is the value of p+2?",
+    "options": [
+      "1002",
+      "1004",
+      "1008",
+      "1006"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Moving two integers advances 2\u00d74 = 8 bytes, so the new address is 1008.",
+    "difficulty": "Medium",
+    "topic": "Pointer Arithmetic"
+  },
+  {
+    "id": 13,
+    "question": "For int arr[5]; which expression is equivalent to the address of the first element?",
+    "options": [
+      "arr",
+      "&arr[0]",
+      "Both A and B",
+      "*arr"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The array name decays to a pointer to its first element in most expressions. Therefore arr and &arr[0] represent the same address.",
+    "difficulty": "Easy",
+    "topic": "Arrays and Pointers"
+  },
+  {
+    "id": 14,
+    "question": "What does *arr represent for int arr[5]={10,20,30,40,50};?",
+    "options": [
+      "Address of array",
+      "10",
+      "20",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "arr points to the first element. Dereferencing it returns the first value, 10.",
+    "difficulty": "Easy",
+    "topic": "Arrays and Pointers"
+  },
+  {
+    "id": 15,
+    "question": "What is the output?\nint arr[]={5,10,15};\nprintf(\"%d\", *(arr+1));",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "Garbage value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "arr+1 points to the second element. Dereferencing it gives 10.",
+    "difficulty": "Medium",
+    "topic": "Arrays and Pointers"
+  },
+  {
+    "id": 16,
+    "question": "Which expression accesses the third element of an array using pointers?",
+    "options": [
+      "*(arr+1)",
+      "*(arr+2)",
+      "arr[3]",
+      "*(arr+3)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Array indexing starts at 0. The third element has index 2, so *(arr+2) accesses it.",
+    "difficulty": "Easy",
+    "topic": "Arrays and Pointers"
+  },
+  {
+    "id": 17,
+    "question": "What is sizeof(p) if p is declared as int *p on a 64-bit system?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "Depends on int"
+    ],
+    "correctAnswer": 2,
+    "explanation": "On most 64-bit systems, pointers occupy 8 bytes regardless of the data type they point to.",
+    "difficulty": "Medium",
+    "topic": "sizeof and Pointers"
+  },
+  {
+    "id": 18,
+    "question": "What does sizeof(*p) return when p is an int *?",
+    "options": [
+      "Size of pointer",
+      "Size of int",
+      "Address size",
+      "Always 8"
+    ],
+    "correctAnswer": 1,
+    "explanation": "*p has type int, so sizeof(*p) returns the size of int.",
+    "difficulty": "Medium",
+    "topic": "sizeof and Pointers"
+  },
+  {
+    "id": 19,
+    "question": "Which loop correctly traverses an integer array using a pointer p?",
+    "options": [
+      "for(i=0;i<n;i++) printf(\"%d\", *(p+i));",
+      "for(i=0;i<n;i++) printf(\"%d\", p+i);",
+      "for(i=0;i<n;i++) printf(\"%d\", &p[i]);",
+      "for(i=0;i<n;i++) printf(\"%d\", *p-i);"
+    ],
+    "correctAnswer": 0,
+    "explanation": "*(p+i) dereferences each successive integer in the array.",
+    "difficulty": "Medium",
+    "topic": "Array Traversal"
+  },
+  {
+    "id": 20,
+    "question": "Which statement about pointer subtraction is correct?",
+    "options": [
+      "It returns the number of bytes between pointers.",
+      "It is valid only for pointers into the same array.",
+      "It is never allowed in C.",
+      "It always returns an address."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Subtracting two pointers is defined only when they refer to elements of the same array (or one past the end). The result is the element distance, not bytes.",
+    "difficulty": "Hard",
+    "topic": "Pointer Arithmetic"
+  }
+]

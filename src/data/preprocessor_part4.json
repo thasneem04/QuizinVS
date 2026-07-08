@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "What is the purpose of the '#' operator inside a function-like macro?",
+    "options": [
+      "Concatenates two tokens",
+      "Converts a macro argument into a string literal",
+      "Includes a header file",
+      "Comments out code"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The '#' operator is called the stringizing operator. It converts a macro parameter into a string literal.",
+    "difficulty": "Medium",
+    "topic": "Stringizing Operator (#)"
+  },
+  {
+    "id": 32,
+    "question": "What is the purpose of the '##' operator in macros?",
+    "options": [
+      "Creates comments",
+      "Concatenates two tokens into one",
+      "Converts a value to a string",
+      "Removes whitespace"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The token pasting operator (##) joins two tokens together during preprocessing.",
+    "difficulty": "Medium",
+    "topic": "Token Pasting (##)"
+  },
+  {
+    "id": 33,
+    "question": "Which macro demonstrates stringizing?",
+    "options": [
+      "#define STR(x) #x",
+      "#define ADD(a,b) a+b",
+      "#define PI 3.14",
+      "#define CAT(a,b) a##b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The '#' before x converts the argument passed to STR into a string.",
+    "difficulty": "Medium",
+    "topic": "Stringizing Operator (#)"
+  },
+  {
+    "id": 34,
+    "question": "Which macro demonstrates token pasting?",
+    "options": [
+      "#define STR(x) #x",
+      "#define CAT(a,b) a##b",
+      "#define MAX(a,b)",
+      "#define SIZE 100"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The '##' operator joins two tokens into a single token during preprocessing.",
+    "difficulty": "Medium",
+    "topic": "Token Pasting (##)"
+  },
+  {
+    "id": 35,
+    "question": "Why should macro parameters usually be enclosed in parentheses?",
+    "options": [
+      "To reduce memory usage",
+      "To avoid operator precedence issues",
+      "To speed up execution",
+      "To make code shorter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Parentheses prevent unexpected results caused by operator precedence during macro expansion.",
+    "difficulty": "Hard",
+    "topic": "Macro Pitfalls"
+  },
+  {
+    "id": 36,
+    "question": "Which macro definition is safer?",
+    "options": [
+      "#define SQUARE(x) x*x",
+      "#define SQUARE(x) ((x)*(x))",
+      "#define SQUARE x*x",
+      "#define SQUARE(x) x"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Using parentheses around parameters and the entire expression prevents precedence-related bugs.",
+    "difficulty": "Hard",
+    "topic": "Macro Pitfalls"
+  },
+  {
+    "id": 37,
+    "question": "What is a nested macro?",
+    "options": [
+      "A macro defined inside another macro expansion",
+      "A macro with no parameters",
+      "A macro stored in memory",
+      "A recursive function"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A nested macro expands another macro as part of its own expansion.",
+    "difficulty": "Medium",
+    "topic": "Nested Macros"
+  },
+  {
+    "id": 38,
+    "question": "What is a common disadvantage of macros compared to functions?",
+    "options": [
+      "Macros require linking",
+      "Macros do not perform type checking",
+      "Macros are slower than functions",
+      "Macros cannot accept parameters"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Macros are expanded as text by the preprocessor, so they do not provide compile-time type checking.",
+    "difficulty": "Hard",
+    "topic": "Macros vs Functions"
+  },
+  {
+    "id": 39,
+    "question": "Which is generally preferred when type safety is important?",
+    "options": [
+      "Function",
+      "Macro",
+      "Preprocessor Directive",
+      "Header Guard"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Functions provide type checking, debugging support, and safer behavior than macros.",
+    "difficulty": "Medium",
+    "topic": "Macros vs Functions"
+  },
+  {
+    "id": 40,
+    "question": "Why are function-like macros still used despite their disadvantages?",
+    "options": [
+      "They eliminate compilation",
+      "They can avoid function call overhead in simple cases",
+      "They automatically allocate memory",
+      "They replace pointers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Simple macros can be expanded inline by the preprocessor, avoiding function call overhead, although modern compilers often optimize inline functions effectively.",
+    "difficulty": "Hard",
+    "topic": "Macro Optimization"
+  }
+]

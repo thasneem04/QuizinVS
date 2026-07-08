@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What is a pointer in C?",
+    "options": [
+      "A variable that stores another variable's value",
+      "A variable that stores the memory address of another variable",
+      "A function that returns an address",
+      "A keyword used to declare variables"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A pointer stores the memory address of another variable. It allows indirect access to the variable stored at that address.",
+    "difficulty": "Easy",
+    "topic": "Pointer Basics"
+  },
+  {
+    "id": 2,
+    "question": "Which operator is used to obtain the address of a variable?",
+    "options": [
+      "*",
+      "&",
+      "%",
+      "#"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The '&' operator returns the memory address of a variable. Example: int a=10; int *p=&a;",
+    "difficulty": "Easy",
+    "topic": "Address Operator"
+  },
+  {
+    "id": 3,
+    "question": "Which operator is used to access the value stored at the address held by a pointer?",
+    "options": [
+      "&",
+      "*",
+      "%",
+      "->"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The '*' dereference operator accesses the value stored at the memory location pointed to by the pointer.",
+    "difficulty": "Easy",
+    "topic": "Dereference Operator"
+  },
+  {
+    "id": 4,
+    "question": "What will be the output?\n\nint a = 10;\nint *p = &a;\nprintf(\"%d\", *p);",
+    "options": [
+      "Address of a",
+      "10",
+      "Garbage value",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "*p dereferences the pointer and prints the value stored at the address of a, which is 10.",
+    "difficulty": "Easy",
+    "topic": "Dereference"
+  },
+  {
+    "id": 5,
+    "question": "What will happen if an uninitialized pointer is dereferenced?",
+    "options": [
+      "Always prints 0",
+      "Always prints NULL",
+      "Undefined behavior and may crash the program",
+      "Compilation Error"
+    ],
+    "correctAnswer": 2,
+    "explanation": "An uninitialized (wild) pointer contains a random address. Dereferencing it causes undefined behavior.",
+    "difficulty": "Medium",
+    "topic": "Wild Pointer"
+  },
+  {
+    "id": 6,
+    "question": "Which of the following is the correct declaration of a pointer to an integer?",
+    "options": [
+      "pointer int p;",
+      "int p*;",
+      "int *p;",
+      "*int p;"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'int *p;' declares p as a pointer to an integer.",
+    "difficulty": "Easy",
+    "topic": "Pointer Declaration"
+  },
+  {
+    "id": 7,
+    "question": "What does the following statement do?\n\nint *p = NULL;",
+    "options": [
+      "Creates a dangling pointer",
+      "Creates a pointer pointing to memory location 0",
+      "Creates a pointer that currently points to no valid object",
+      "Causes a compilation error"
+    ],
+    "correctAnswer": 2,
+    "explanation": "NULL indicates the pointer is intentionally not pointing to a valid object.",
+    "difficulty": "Easy",
+    "topic": "NULL Pointer"
+  },
+  {
+    "id": 8,
+    "question": "Which pointer type can hold the address of any data type?",
+    "options": [
+      "int *",
+      "char *",
+      "float *",
+      "void *"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A void pointer is a generic pointer that can store the address of any data type.",
+    "difficulty": "Medium",
+    "topic": "Void Pointer"
+  },
+  {
+    "id": 9,
+    "question": "What is printed by printf(\"%p\", (void *)p)?",
+    "options": [
+      "The value stored",
+      "The address stored in p",
+      "Garbage always",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "%p prints the address contained in the pointer. Casting to void* matches the expected type.",
+    "difficulty": "Medium",
+    "topic": "Printing Addresses"
+  },
+  {
+    "id": 10,
+    "question": "Why is (void *) commonly used while printing pointers with %p?",
+    "options": [
+      "To convert to integer",
+      "Because %p expects a void *",
+      "To reduce memory usage",
+      "To improve speed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The C standard specifies that %p expects a void*. Casting improves portability.",
+    "difficulty": "Medium",
+    "topic": "Void Pointer"
+  }
+]

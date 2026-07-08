@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "Why does structure padding occur?",
+    "options": [
+      "To reduce the number of members",
+      "To satisfy memory alignment requirements",
+      "To remove unused variables",
+      "To increase recursion speed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Compilers insert padding bytes so members are aligned efficiently for the processor.",
+    "difficulty": "Medium",
+    "topic": "Structure Padding"
+  },
+  {
+    "id": 32,
+    "question": "Which operator is used to determine the size of a structure?",
+    "options": [
+      "length",
+      "sizeof",
+      "size",
+      "count"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The sizeof operator returns the total memory occupied by a structure, including any padding.",
+    "difficulty": "Easy",
+    "topic": "sizeof"
+  },
+  {
+    "id": 33,
+    "question": "Which factor can affect the result of sizeof(struct)?",
+    "options": [
+      "Member alignment and padding",
+      "Variable names",
+      "Comments",
+      "Header file order"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Alignment rules and inserted padding can change the total size of a structure.",
+    "difficulty": "Hard",
+    "topic": "Memory Alignment"
+  },
+  {
+    "id": 34,
+    "question": "What is the primary purpose of memory alignment?",
+    "options": [
+      "Reduce source code length",
+      "Improve memory access efficiency",
+      "Increase recursion depth",
+      "Avoid using pointers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Proper alignment allows processors to access memory more efficiently.",
+    "difficulty": "Medium",
+    "topic": "Memory Alignment"
+  },
+  {
+    "id": 35,
+    "question": "What is a bit-field in a structure?",
+    "options": [
+      "A function inside a structure",
+      "A member that occupies a specified number of bits",
+      "A pointer to a structure",
+      "A nested structure"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bit-fields allow small integer values to use only the required number of bits.",
+    "difficulty": "Hard",
+    "topic": "Bit Fields"
+  },
+  {
+    "id": 36,
+    "question": "Which declaration defines a 3-bit unsigned bit-field named flag?",
+    "options": [
+      "unsigned flag:3;",
+      "unsigned:3 flag;",
+      "bit flag(3);",
+      "unsigned flag[3];"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bit-fields are declared using a colon followed by the number of bits.",
+    "difficulty": "Hard",
+    "topic": "Bit Fields"
+  },
+  {
+    "id": 37,
+    "question": "What is the output?\nstruct S{int x;};\nstruct S a={25};\nstruct S *p=&a;\nprintf(\"%d\", p->x);",
+    "options": [
+      "0",
+      "25",
+      "Compilation Error",
+      "Garbage Value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The arrow operator accesses member x through the structure pointer.",
+    "difficulty": "Easy",
+    "topic": "Structure Pointer"
+  },
+  {
+    "id": 38,
+    "question": "Which expression is equivalent to p->age?",
+    "options": [
+      "(*p).age",
+      "*p.age",
+      "p.age",
+      "&p.age"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The arrow operator is shorthand for dereferencing the pointer and then using the dot operator.",
+    "difficulty": "Medium",
+    "topic": "Pointer to Structure"
+  },
+  {
+    "id": 39,
+    "question": "Why is understanding structure padding important?",
+    "options": [
+      "To predict memory usage and improve performance",
+      "To avoid loops",
+      "To replace arrays",
+      "To eliminate functions"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Padding affects memory consumption and data layout, which can matter in systems programming.",
+    "difficulty": "Hard",
+    "topic": "Padding"
+  },
+  {
+    "id": 40,
+    "question": "Which statement about structure pointers is correct?",
+    "options": [
+      "They cannot access members",
+      "They use the -> operator to access members",
+      "They require recursion",
+      "They cannot be passed to functions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Structure pointers use the arrow operator to access members efficiently.",
+    "difficulty": "Easy",
+    "topic": "Structure Pointers"
+  }
+]

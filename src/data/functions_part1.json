@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What is the primary purpose of a function in C?",
+    "options": [
+      "Store data",
+      "Reuse a block of code",
+      "Allocate memory",
+      "Declare variables"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Functions promote code reuse and modular programming.",
+    "difficulty": "Easy",
+    "topic": "Functions"
+  },
+  {
+    "id": 2,
+    "question": "Which keyword is used to return a value from a function?",
+    "options": [
+      "break",
+      "return",
+      "exit",
+      "goto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The return statement sends a value back to the caller.",
+    "difficulty": "Easy",
+    "topic": "Return Statement"
+  },
+  {
+    "id": 3,
+    "question": "Which is a valid function prototype?",
+    "options": [
+      "int add(int,int);",
+      "add(int,int);",
+      "function add();",
+      "int add=int();"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A prototype specifies the return type, function name, and parameter types.",
+    "difficulty": "Easy",
+    "topic": "Function Prototype"
+  },
+  {
+    "id": 4,
+    "question": "A function declaration is also called a:",
+    "options": [
+      "Definition",
+      "Prototype",
+      "Block",
+      "Module"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The declaration is commonly known as the function prototype.",
+    "difficulty": "Easy",
+    "topic": "Prototype"
+  },
+  {
+    "id": 5,
+    "question": "Which part contains executable statements?",
+    "options": [
+      "Prototype",
+      "Function definition",
+      "Return type",
+      "Header"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The function definition contains the executable body.",
+    "difficulty": "Easy",
+    "topic": "Function Definition"
+  },
+  {
+    "id": 6,
+    "question": "What is the output?\nint sq(int x){return x*x;}\nprintf(\"%d\",sq(4));",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "20"
+    ],
+    "correctAnswer": 2,
+    "explanation": "4 \u00d7 4 = 16.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 7,
+    "question": "How many values can a C function directly return?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Unlimited"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A function returns one value directly; multiple values require pointers or structures.",
+    "difficulty": "Medium",
+    "topic": "Return Values"
+  },
+  {
+    "id": 8,
+    "question": "Which function starts execution in a C program?",
+    "options": [
+      "start()",
+      "main()",
+      "init()",
+      "run()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Execution always begins with main().",
+    "difficulty": "Easy",
+    "topic": "main()"
+  },
+  {
+    "id": 9,
+    "question": "Values passed during a function call are called:",
+    "options": [
+      "Formal parameters",
+      "Actual arguments",
+      "Local variables",
+      "Identifiers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Arguments supplied by the caller are actual arguments.",
+    "difficulty": "Medium",
+    "topic": "Arguments"
+  },
+  {
+    "id": 10,
+    "question": "Variables listed in a function definition are called:",
+    "options": [
+      "Actual arguments",
+      "Formal parameters",
+      "Global variables",
+      "Constants"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The variables declared in the function header are formal parameters.",
+    "difficulty": "Medium",
+    "topic": "Parameters"
+  }
+]

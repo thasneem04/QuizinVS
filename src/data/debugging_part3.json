@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "What is the primary goal of code optimization?",
+    "options": [
+      "Increase compilation time",
+      "Improve performance and/or reduce memory usage",
+      "Increase source code size",
+      "Remove all comments"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Optimization aims to make programs run faster, use less memory, or both while preserving correctness.",
+    "difficulty": "Easy",
+    "topic": "Optimization"
+  },
+  {
+    "id": 22,
+    "question": "Which GCC optimization level performs no optimization?",
+    "options": [
+      "-O0",
+      "-O1",
+      "-O2",
+      "-O3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "-O0 disables optimizations and is commonly used while debugging.",
+    "difficulty": "Easy",
+    "topic": "Compiler Optimization"
+  },
+  {
+    "id": 23,
+    "question": "Which optimization level generally provides a good balance between performance and compilation time?",
+    "options": [
+      "-O0",
+      "-O1",
+      "-O2",
+      "-Os"
+    ],
+    "correctAnswer": 2,
+    "explanation": "-O2 enables many optimizations while avoiding some aggressive transformations used by -O3.",
+    "difficulty": "Medium",
+    "topic": "Compiler Optimization"
+  },
+  {
+    "id": 24,
+    "question": "Which optimization level enables more aggressive optimizations that may increase code size?",
+    "options": [
+      "-O0",
+      "-O1",
+      "-O2",
+      "-O3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "-O3 enables additional optimizations focused on maximizing execution speed, sometimes at the cost of larger binaries.",
+    "difficulty": "Medium",
+    "topic": "Compiler Optimization"
+  },
+  {
+    "id": 25,
+    "question": "What is profiling?",
+    "options": [
+      "Formatting source code",
+      "Measuring where a program spends its execution time",
+      "Allocating heap memory",
+      "Checking syntax"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Profiling helps identify performance bottlenecks by measuring execution time spent in different parts of a program.",
+    "difficulty": "Medium",
+    "topic": "Profiling"
+  },
+  {
+    "id": 26,
+    "question": "A performance bottleneck is:",
+    "options": [
+      "The fastest part of a program",
+      "A section that significantly limits overall performance",
+      "A compiler warning",
+      "A syntax error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Optimizing bottlenecks often provides the greatest improvement in overall performance.",
+    "difficulty": "Easy",
+    "topic": "Performance"
+  },
+  {
+    "id": 27,
+    "question": "What is time optimization?",
+    "options": [
+      "Reducing program execution time",
+      "Reducing memory usage only",
+      "Removing variables",
+      "Adding comments"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Time optimization focuses on making the program execute faster.",
+    "difficulty": "Easy",
+    "topic": "Time Optimization"
+  },
+  {
+    "id": 28,
+    "question": "What is space optimization?",
+    "options": [
+      "Reducing memory usage",
+      "Increasing CPU usage",
+      "Reducing compilation time",
+      "Adding variables"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Space optimization minimizes the amount of memory consumed by a program.",
+    "difficulty": "Easy",
+    "topic": "Space Optimization"
+  },
+  {
+    "id": 29,
+    "question": "Which should generally be done before attempting manual optimization?",
+    "options": [
+      "Guess which code is slow",
+      "Profile the program",
+      "Remove all functions",
+      "Disable compiler optimizations"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Profiling identifies the real bottlenecks so optimization efforts are focused where they matter most.",
+    "difficulty": "Medium",
+    "topic": "Optimization Strategy"
+  },
+  {
+    "id": 30,
+    "question": "Which statement is considered a good optimization practice?",
+    "options": [
+      "Optimize everything first",
+      "Write correct code first, then optimize measured bottlenecks",
+      "Always use -O3",
+      "Ignore readability"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Correctness comes first. Measure performance, then optimize only the parts that actually need improvement.",
+    "difficulty": "Medium",
+    "topic": "Optimization Best Practices"
+  }
+]

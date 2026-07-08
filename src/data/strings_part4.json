@@ -1,0 +1,142 @@
+[
+  {
+    "id": 31,
+    "question": "Which ASCII value represents the character 'A'?",
+    "options": [
+      "65",
+      "97",
+      "48",
+      "90"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In the ASCII table, uppercase 'A' has the decimal value 65.",
+    "difficulty": "Easy",
+    "topic": "ASCII"
+  },
+  {
+    "id": 32,
+    "question": "Which ASCII value represents the character 'a'?",
+    "options": [
+      "65",
+      "97",
+      "122",
+      "48"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lowercase 'a' has the ASCII value 97.",
+    "difficulty": "Easy",
+    "topic": "ASCII"
+  },
+  {
+    "id": 33,
+    "question": "How can an uppercase English letter be converted to lowercase using ASCII values?",
+    "options": [
+      "Add 32",
+      "Subtract 32",
+      "Multiply by 2",
+      "Divide by 2"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In ASCII, lowercase letters are 32 positions after their uppercase equivalents.",
+    "difficulty": "Medium",
+    "topic": "Case Conversion"
+  },
+  {
+    "id": 34,
+    "question": "Which function is recommended for safely reading a line of text from standard input?",
+    "options": [
+      "gets()",
+      "scanf(\"%s\")",
+      "fgets()",
+      "strcpy()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "fgets() limits the number of characters read, making it safer than gets().",
+    "difficulty": "Medium",
+    "topic": "Input Functions"
+  },
+  {
+    "id": 35,
+    "question": "Why should gets() be avoided?",
+    "options": [
+      "It is too slow",
+      "It cannot read characters",
+      "It can cause buffer overflows",
+      "It only reads numbers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "gets() does not check the input length and can overflow the destination buffer.",
+    "difficulty": "Medium",
+    "topic": "Input Safety"
+  },
+  {
+    "id": 36,
+    "question": "Which expression checks whether a character ch is a digit?",
+    "options": [
+      "ch>='0' && ch<='9'",
+      "ch>='A' && ch<='Z'",
+      "ch>='a' && ch<='z'",
+      "ch==' '"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Digits occupy the ASCII range from '0' to '9'.",
+    "difficulty": "Easy",
+    "topic": "Character Classification"
+  },
+  {
+    "id": 37,
+    "question": "Lexicographical comparison between two strings is commonly performed using:",
+    "options": [
+      "strlen()",
+      "strcmp()",
+      "strcpy()",
+      "strcat()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strcmp() compares strings based on dictionary (lexicographical) order.",
+    "difficulty": "Easy",
+    "topic": "Lexicographical Order"
+  },
+  {
+    "id": 38,
+    "question": "What is the output?\nchar s[]=\"Hello\";\nprintf(\"%c\", s[0]+32);",
+    "options": [
+      "H",
+      "h",
+      "e",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Adding 32 converts uppercase 'H' (72) to lowercase 'h' (104) in ASCII.",
+    "difficulty": "Hard",
+    "topic": "ASCII Output"
+  },
+  {
+    "id": 39,
+    "question": "Which practice helps prevent common string bugs?",
+    "options": [
+      "Allocate enough space for the null terminator",
+      "Ignore string length",
+      "Always use gets()",
+      "Modify string literals"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Always reserve space for '\\0' and avoid writing beyond the allocated buffer.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 40,
+    "question": "Which statement about C strings is correct?",
+    "options": [
+      "Strings automatically resize",
+      "Every valid C string ends with '\\0'",
+      "strlen() counts '\\0'",
+      "String literals are integer arrays"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The null terminator marks the end of every valid C string.",
+    "difficulty": "Easy",
+    "topic": "String Concepts"
+  }
+]

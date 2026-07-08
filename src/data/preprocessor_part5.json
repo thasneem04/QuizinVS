@@ -1,0 +1,142 @@
+[
+  {
+    "id": 41,
+    "question": "What is the output?\n#define PI 3.14\nprintf(\"%.2f\", PI);",
+    "options": [
+      "3.14",
+      "3.00",
+      "Compilation Error",
+      "Garbage Value"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The preprocessor replaces PI with 3.14 before compilation, so the output is 3.14.",
+    "difficulty": "Medium",
+    "topic": "Output Prediction"
+  },
+  {
+    "id": 42,
+    "question": "Why can macros sometimes produce unexpected results?",
+    "options": [
+      "They are executed at runtime",
+      "They are expanded as plain text before compilation",
+      "They allocate extra memory",
+      "They are slower than functions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Macros perform textual substitution, so missing parentheses or repeated arguments can cause unexpected behavior.",
+    "difficulty": "Hard",
+    "topic": "Macro Pitfalls"
+  },
+  {
+    "id": 43,
+    "question": "Which is the safest replacement for a complex function-like macro?",
+    "options": [
+      "goto",
+      "inline function",
+      "Global variable",
+      "typedef"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Inline functions provide type checking, better debugging, and compiler optimizations while avoiding many macro pitfalls.",
+    "difficulty": "Medium",
+    "topic": "Inline Functions"
+  },
+  {
+    "id": 44,
+    "question": "Which directive is commonly used to prevent a source file from compiling on unsupported platforms?",
+    "options": [
+      "#error",
+      "#define",
+      "#pragma",
+      "#line"
+    ],
+    "correctAnswer": 0,
+    "explanation": "#error stops compilation with a custom message when a required condition is not satisfied.",
+    "difficulty": "Medium",
+    "topic": "#error"
+  },
+  {
+    "id": 45,
+    "question": "Which predefined macro is most useful while debugging to identify where an error occurred?",
+    "options": [
+      "__LINE__",
+      "__TIME__",
+      "__DATE__",
+      "__STDC__"
+    ],
+    "correctAnswer": 0,
+    "explanation": "__LINE__ expands to the current line number, making it useful in debugging messages.",
+    "difficulty": "Easy",
+    "topic": "Predefined Macros"
+  },
+  {
+    "id": 46,
+    "question": "Which statement about conditional compilation is correct?",
+    "options": [
+      "It is evaluated during program execution.",
+      "It is processed before compilation.",
+      "It requires dynamic memory allocation.",
+      "It can only be used in header files."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Conditional compilation decisions are made by the preprocessor before the compiler translates the code.",
+    "difficulty": "Medium",
+    "topic": "Conditional Compilation"
+  },
+  {
+    "id": 47,
+    "question": "Why are include guards considered a best practice?",
+    "options": [
+      "They make programs execute faster.",
+      "They prevent multiple inclusion of the same header file.",
+      "They reduce heap memory usage.",
+      "They replace function prototypes."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Include guards prevent duplicate declarations and redefinition errors caused by including the same header multiple times.",
+    "difficulty": "Easy",
+    "topic": "Include Guards"
+  },
+  {
+    "id": 48,
+    "question": "Which feature allows a macro argument to become part of an identifier?",
+    "options": [
+      "#",
+      "##",
+      "#pragma",
+      "#line"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The token pasting operator (##) joins two tokens into a single identifier during preprocessing.",
+    "difficulty": "Hard",
+    "topic": "Token Pasting"
+  },
+  {
+    "id": 49,
+    "question": "What is the main role of the C preprocessor?",
+    "options": [
+      "Execute machine code",
+      "Process directives and expand macros before compilation",
+      "Manage dynamic memory",
+      "Link object files"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The preprocessor performs tasks such as macro expansion, file inclusion, and conditional compilation before the compiler runs.",
+    "difficulty": "Easy",
+    "topic": "Preprocessor"
+  },
+  {
+    "id": 50,
+    "question": "Which practice is recommended when writing macros?",
+    "options": [
+      "Avoid parentheses around parameters",
+      "Use descriptive names and parenthesize parameters",
+      "Replace every function with a macro",
+      "Use macros for all debugging"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Using meaningful names and enclosing parameters and expressions in parentheses makes macros safer and easier to maintain.",
+    "difficulty": "Hard",
+    "topic": "Best Practices"
+  }
+]

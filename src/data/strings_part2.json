@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "Which function copies at most n characters from one string to another?",
+    "options": [
+      "strcpy()",
+      "strncpy()",
+      "strcmp()",
+      "strcat()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strncpy() copies up to the specified number of characters from the source string.",
+    "difficulty": "Easy",
+    "topic": "strncpy()"
+  },
+  {
+    "id": 12,
+    "question": "Which function compares at most n characters of two strings?",
+    "options": [
+      "strncmp()",
+      "strcmp()",
+      "strlen()",
+      "strchr()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "strncmp() compares the first n characters of two strings.",
+    "difficulty": "Easy",
+    "topic": "strncmp()"
+  },
+  {
+    "id": 13,
+    "question": "Which function returns a pointer to the first occurrence of a character in a string?",
+    "options": [
+      "strstr()",
+      "strchr()",
+      "strtok()",
+      "strcat()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strchr() searches for the first occurrence of a character in a string.",
+    "difficulty": "Medium",
+    "topic": "strchr()"
+  },
+  {
+    "id": 14,
+    "question": "Which function searches for one string inside another?",
+    "options": [
+      "strchr()",
+      "strstr()",
+      "strcmp()",
+      "strlen()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strstr() returns a pointer to the first occurrence of a substring.",
+    "difficulty": "Medium",
+    "topic": "strstr()"
+  },
+  {
+    "id": 15,
+    "question": "Which function is commonly used to split a string into tokens?",
+    "options": [
+      "strcpy()",
+      "strtok()",
+      "strcat()",
+      "strncmp()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strtok() breaks a string into tokens based on specified delimiters.",
+    "difficulty": "Medium",
+    "topic": "strtok()"
+  },
+  {
+    "id": 16,
+    "question": "Which loop is commonly used to traverse every character in a string?",
+    "options": [
+      "switch",
+      "for or while",
+      "goto",
+      "do-while only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Strings are typically traversed using for or while loops until the null terminator is reached.",
+    "difficulty": "Easy",
+    "topic": "String Traversal"
+  },
+  {
+    "id": 17,
+    "question": "What is the output?\nchar str[] = \"ChatGPT\";\nprintf(\"%c\", *(str + 4));",
+    "options": [
+      "t",
+      "G",
+      "P",
+      "T"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Indexing starts at 0: C(0), h(1), a(2), t(3), G(4). Therefore *(str+4) is 'G'.",
+    "difficulty": "Medium",
+    "topic": "Pointers and Strings"
+  },
+  {
+    "id": 18,
+    "question": "Which statement about character arrays and character pointers is true?",
+    "options": [
+      "They are always identical",
+      "A character array stores characters directly, while a character pointer stores an address",
+      "Character pointers cannot point to strings",
+      "Character arrays cannot be modified"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A character array contains the characters themselves. A character pointer stores the address of a string.",
+    "difficulty": "Hard",
+    "topic": "Character Arrays vs Pointers"
+  },
+  {
+    "id": 19,
+    "question": "What is the output?\nchar str[] = \"ABC\";\nprintf(\"%zu\", sizeof(str));",
+    "options": [
+      "3",
+      "4",
+      "8",
+      "Depends on compiler"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The array stores 'A', 'B', 'C', and the null terminator '\\0', so sizeof(str) is 4 bytes.",
+    "difficulty": "Hard",
+    "topic": "sizeof()"
+  },
+  {
+    "id": 20,
+    "question": "Which statement about strlen() and sizeof() is correct?",
+    "options": [
+      "Both always return the same value",
+      "strlen() counts visible characters, while sizeof() returns the allocated size of the array",
+      "sizeof() ignores the null terminator",
+      "strlen() includes the null terminator"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strlen() returns the number of characters before '\\0', while sizeof() returns the total memory occupied by the array.",
+    "difficulty": "Hard",
+    "topic": "strlen() vs sizeof()"
+  }
+]

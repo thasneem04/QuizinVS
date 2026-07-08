@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "question": "Which header provides the assert() macro?",
+    "options": [
+      "stdio.h",
+      "assert.h",
+      "stdlib.h",
+      "errno.h"
+    ],
+    "correctAnswer": 1,
+    "explanation": "assert() is declared in <assert.h> and is used to detect programming errors during development.",
+    "difficulty": "Easy",
+    "topic": "Assertions"
+  },
+  {
+    "id": 12,
+    "question": "What does assert(expression) do when the expression is false?",
+    "options": [
+      "Ignores it",
+      "Terminates the program with a diagnostic message",
+      "Returns NULL",
+      "Restarts the program"
+    ],
+    "correctAnswer": 1,
+    "explanation": "If the expression evaluates to false, assert() prints diagnostic information and aborts the program.",
+    "difficulty": "Easy",
+    "topic": "Assertions"
+  },
+  {
+    "id": 13,
+    "question": "What is a stack trace?",
+    "options": [
+      "A list of compiler warnings",
+      "A record of active function calls leading to a point in execution",
+      "A memory allocation table",
+      "A variable list"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A stack trace helps identify the sequence of function calls that led to an error.",
+    "difficulty": "Medium",
+    "topic": "Stack Trace"
+  },
+  {
+    "id": 14,
+    "question": "What is a core dump?",
+    "options": [
+      "A backup file",
+      "A snapshot of program memory created after a crash",
+      "A header file",
+      "A compiler option"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A core dump stores the program state after a crash and helps with debugging.",
+    "difficulty": "Medium",
+    "topic": "Core Dump"
+  },
+  {
+    "id": 15,
+    "question": "Which header declares errno?",
+    "options": [
+      "errno.h",
+      "stdio.h",
+      "assert.h",
+      "string.h"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The global error indicator errno is declared in <errno.h>.",
+    "difficulty": "Easy",
+    "topic": "errno"
+  },
+  {
+    "id": 16,
+    "question": "What is errno primarily used for?",
+    "options": [
+      "Loop control",
+      "Storing error codes from library functions",
+      "Allocating memory",
+      "Optimizing code"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Many library functions set errno to indicate the reason for a failure.",
+    "difficulty": "Medium",
+    "topic": "errno"
+  },
+  {
+    "id": 17,
+    "question": "What is defensive programming?",
+    "options": [
+      "Ignoring invalid input",
+      "Writing code that checks for invalid conditions and handles errors safely",
+      "Using only global variables",
+      "Avoiding functions"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Defensive programming anticipates errors and validates inputs to make software more reliable.",
+    "difficulty": "Medium",
+    "topic": "Defensive Programming"
+  },
+  {
+    "id": 18,
+    "question": "Which practice helps prevent runtime errors?",
+    "options": [
+      "Ignoring return values",
+      "Validating inputs before use",
+      "Using more global variables",
+      "Removing error checks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Input validation and error checking reduce unexpected failures.",
+    "difficulty": "Easy",
+    "topic": "Runtime Error Prevention"
+  },
+  {
+    "id": 19,
+    "question": "When debugging a crash, what should you inspect first?",
+    "options": [
+      "Font settings",
+      "Error message and stack trace",
+      "Program icon",
+      "Compiler theme"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The error message and stack trace usually provide the fastest clues to the root cause.",
+    "difficulty": "Medium",
+    "topic": "Debugging Strategy"
+  },
+  {
+    "id": 20,
+    "question": "Which habit makes debugging easier?",
+    "options": [
+      "Write meaningful variable names and small functions",
+      "Ignore warnings",
+      "Avoid comments",
+      "Write everything in one function"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Readable code with modular functions is easier to understand and debug.",
+    "difficulty": "Easy",
+    "topic": "Debugging Best Practices"
+  }
+]

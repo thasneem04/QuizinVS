@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "Where is memory allocated by malloc() stored?",
+    "options": [
+      "Stack",
+      "Heap",
+      "Code segment",
+      "Register"
+    ],
+    "correctAnswer": 1,
+    "explanation": "malloc() allocates memory from the heap, which must later be released with free().",
+    "difficulty": "Easy",
+    "topic": "Heap Memory"
+  },
+  {
+    "id": 2,
+    "question": "Which header file declares malloc(), calloc(), realloc(), and free()?",
+    "options": [
+      "stdio.h",
+      "string.h",
+      "stdlib.h",
+      "memory.h"
+    ],
+    "correctAnswer": 2,
+    "explanation": "These dynamic memory functions are declared in <stdlib.h>.",
+    "difficulty": "Easy",
+    "topic": "Header Files"
+  },
+  {
+    "id": 3,
+    "question": "Which function allocates uninitialized memory?",
+    "options": [
+      "calloc()",
+      "malloc()",
+      "free()",
+      "realloc()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "malloc() allocates memory but does not initialize it.",
+    "difficulty": "Easy",
+    "topic": "malloc"
+  },
+  {
+    "id": 4,
+    "question": "Which function allocates memory and initializes it to zero?",
+    "options": [
+      "malloc()",
+      "realloc()",
+      "calloc()",
+      "free()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "calloc() allocates memory for multiple elements and zero-initializes the allocated bytes.",
+    "difficulty": "Easy",
+    "topic": "calloc"
+  },
+  {
+    "id": 5,
+    "question": "Which function releases dynamically allocated memory?",
+    "options": [
+      "delete()",
+      "release()",
+      "free()",
+      "remove()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Always call free() for memory obtained through malloc(), calloc(), or realloc().",
+    "difficulty": "Easy",
+    "topic": "free"
+  },
+  {
+    "id": 6,
+    "question": "What should you check immediately after calling malloc()?",
+    "options": [
+      "Whether the pointer is NULL",
+      "Whether sizeof(int)==4",
+      "Whether memory is zero",
+      "Nothing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "malloc() returns NULL if allocation fails, so always verify the returned pointer.",
+    "difficulty": "Medium",
+    "topic": "Allocation Failure"
+  },
+  {
+    "id": 7,
+    "question": "What happens if malloc() fails?",
+    "options": [
+      "Returns 0",
+      "Returns NULL",
+      "Terminates the program",
+      "Throws an exception"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In C, allocation failure is indicated by returning NULL.",
+    "difficulty": "Medium",
+    "topic": "Allocation Failure"
+  },
+  {
+    "id": 8,
+    "question": "Which code correctly allocates memory for 10 integers?",
+    "options": [
+      "malloc(10);",
+      "malloc(10*sizeof(int));",
+      "calloc(sizeof(int),10*sizeof(int));",
+      "malloc(sizeof(10));"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Allocate enough bytes for 10 integers using 10 * sizeof(int).",
+    "difficulty": "Medium",
+    "topic": "malloc"
+  },
+  {
+    "id": 9,
+    "question": "Why is sizeof(type) preferred over hardcoded sizes?",
+    "options": [
+      "Improves readability only",
+      "Ensures portability across platforms",
+      "Makes allocation faster",
+      "Avoids free()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Different systems may use different type sizes. sizeof keeps code portable.",
+    "difficulty": "Medium",
+    "topic": "Best Practices"
+  },
+  {
+    "id": 10,
+    "question": "Which memory region stores local variables?",
+    "options": [
+      "Heap",
+      "Stack",
+      "Data Segment",
+      "Text Segment"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Local variables are typically stored on the stack, while malloc() uses the heap.",
+    "difficulty": "Easy",
+    "topic": "Stack vs Heap"
+  }
+]

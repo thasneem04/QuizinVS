@@ -1,0 +1,142 @@
+[
+  {
+    "id": 21,
+    "question": "What is a union in C?",
+    "options": [
+      "A collection where all members share the same memory",
+      "A collection of functions",
+      "A pointer",
+      "An array"
+    ],
+    "correctAnswer": 0,
+    "explanation": "All members of a union occupy the same memory location, so only one member's value is valid at a time.",
+    "difficulty": "Easy",
+    "topic": "Union"
+  },
+  {
+    "id": 22,
+    "question": "Which keyword is used to define a union?",
+    "options": [
+      "struct",
+      "union",
+      "enum",
+      "typedef"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The union keyword defines a union type.",
+    "difficulty": "Easy",
+    "topic": "Union Declaration"
+  },
+  {
+    "id": 23,
+    "question": "What is the main advantage of a union?",
+    "options": [
+      "Faster loops",
+      "Reduced memory usage",
+      "Automatic sorting",
+      "Multiple inheritance"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Because all members share the same memory, unions use memory efficiently.",
+    "difficulty": "Easy",
+    "topic": "Union"
+  },
+  {
+    "id": 24,
+    "question": "In a union, writing to one member and then reading another member generally results in:",
+    "options": [
+      "Guaranteed correct value",
+      "Undefined or implementation-defined behavior depending on context",
+      "Compilation error",
+      "Memory leak"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Since members share storage, reading a different member than the one most recently written is generally not portable.",
+    "difficulty": "Hard",
+    "topic": "Union Memory"
+  },
+  {
+    "id": 25,
+    "question": "Which statement correctly compares structures and unions?",
+    "options": [
+      "Structures share memory; unions do not",
+      "Unions share memory; structures allocate separate memory for each member",
+      "Both always occupy the same size",
+      "They are identical"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Structure members have separate storage, while union members share one storage area.",
+    "difficulty": "Medium",
+    "topic": "Structure vs Union"
+  },
+  {
+    "id": 26,
+    "question": "What is an enum in C?",
+    "options": [
+      "A loop",
+      "A user-defined type consisting of named integer constants",
+      "A pointer",
+      "A function"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An enumeration defines a set of named integral constants.",
+    "difficulty": "Easy",
+    "topic": "enum"
+  },
+  {
+    "id": 27,
+    "question": "What is the default value of the first enumerator if none is specified?",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "Depends on compiler"
+    ],
+    "correctAnswer": 1,
+    "explanation": "By default, the first enumerator has value 0 and subsequent values increase by 1.",
+    "difficulty": "Easy",
+    "topic": "enum"
+  },
+  {
+    "id": 28,
+    "question": "What is the value of GREEN?\nenum Color {RED, GREEN, BLUE};",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RED=0, GREEN=1, BLUE=2 by default.",
+    "difficulty": "Easy",
+    "topic": "enum Output"
+  },
+  {
+    "id": 29,
+    "question": "Which declaration is valid?",
+    "options": [
+      "enum Day {MON,TUE};",
+      "enumeration Day {MON};",
+      "enum = {A,B};",
+      "enum Day(MON,TUE);"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The enum keyword is used with a list of named constants enclosed in braces.",
+    "difficulty": "Easy",
+    "topic": "enum Declaration"
+  },
+  {
+    "id": 30,
+    "question": "When are unions typically preferred?",
+    "options": [
+      "When all members must be used simultaneously",
+      "When only one of several data representations is needed at a time",
+      "For recursion",
+      "For arrays only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Unions are ideal when different representations share the same storage and only one is active at a time.",
+    "difficulty": "Medium",
+    "topic": "Union Applications"
+  }
+]

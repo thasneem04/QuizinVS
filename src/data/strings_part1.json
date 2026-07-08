@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "In C, a string is stored as:",
+    "options": [
+      "An integer array",
+      "A character array terminated by '\\0'",
+      "A pointer only",
+      "A float array"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A C string is a character array ending with the null character ('\\0'), which marks the end of the string.",
+    "difficulty": "Easy",
+    "topic": "String Basics"
+  },
+  {
+    "id": 2,
+    "question": "Which declaration correctly creates a string capable of storing \"Hello\"?",
+    "options": [
+      "char str = \"Hello\";",
+      "char str[6] = \"Hello\";",
+      "string str = \"Hello\";",
+      "char str(6) = \"Hello\";"
+    ],
+    "correctAnswer": 1,
+    "explanation": "\"Hello\" has 5 characters plus the terminating '\\0', so the array needs 6 elements.",
+    "difficulty": "Easy",
+    "topic": "String Declaration"
+  },
+  {
+    "id": 3,
+    "question": "Which character marks the end of a C string?",
+    "options": [
+      "'\\n'",
+      "' '",
+      "'\\0'",
+      "'\\t'"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The null terminator ('\\0') indicates where a C string ends.",
+    "difficulty": "Easy",
+    "topic": "Null Terminator"
+  },
+  {
+    "id": 4,
+    "question": "Which header file declares common string functions such as strlen() and strcpy()?",
+    "options": [
+      "stdio.h",
+      "stdlib.h",
+      "string.h",
+      "math.h"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Most standard string manipulation functions are declared in <string.h>.",
+    "difficulty": "Easy",
+    "topic": "Header Files"
+  },
+  {
+    "id": 5,
+    "question": "What does strlen() return?",
+    "options": [
+      "Size of the array in bytes",
+      "Number of characters before the null terminator",
+      "Memory address of the string",
+      "Length including '\\0'"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strlen() counts only the visible characters and does not include the terminating '\\0'.",
+    "difficulty": "Easy",
+    "topic": "strlen()"
+  },
+  {
+    "id": 6,
+    "question": "What is the output?\nchar str[] = \"Code\";\nprintf(\"%c\", str[2]);",
+    "options": [
+      "C",
+      "o",
+      "d",
+      "e"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Indexing starts at 0: C(0), o(1), d(2), e(3).",
+    "difficulty": "Easy",
+    "topic": "String Indexing"
+  },
+  {
+    "id": 7,
+    "question": "Which function copies one string into another?",
+    "options": [
+      "strcmp()",
+      "strcpy()",
+      "strlen()",
+      "strcat()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strcpy() copies the source string into the destination string.",
+    "difficulty": "Easy",
+    "topic": "strcpy()"
+  },
+  {
+    "id": 8,
+    "question": "Which function compares two strings?",
+    "options": [
+      "strcpy()",
+      "strcmp()",
+      "strlen()",
+      "strchr()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "strcmp() compares two strings lexicographically and returns an integer indicating the result.",
+    "difficulty": "Easy",
+    "topic": "strcmp()"
+  },
+  {
+    "id": 9,
+    "question": "Which function concatenates two strings?",
+    "options": [
+      "strcat()",
+      "strcmp()",
+      "strncpy()",
+      "strlen()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "strcat() appends the source string to the end of the destination string.",
+    "difficulty": "Easy",
+    "topic": "strcat()"
+  },
+  {
+    "id": 10,
+    "question": "What is the output?\nchar str[] = \"AI\";\nprintf(\"%zu\", strlen(str));",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Compilation Error"
+    ],
+    "correctAnswer": 1,
+    "explanation": "\"AI\" contains two characters. strlen() returns 2.",
+    "difficulty": "Easy",
+    "topic": "Output Prediction"
+  }
+]
